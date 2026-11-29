@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-11-29T03:35:44.792538+00:00",
+  "updated_at_utc": "2026-11-29T08:33:56.399515+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@mirai_omochabako",
+      "title": "【速報図解】「スマホ依存」解消グッズが人気｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/FdPTHvo5j60",
+      "orientation": "9:16",
+      "duration_sec": 55.06,
+      "published_at_utc": "2026-11-29T08:32:54.932702+00:00"
+    },
     {
       "channel_handle": "@マインドハック-v1c",
       "title": "【速報図解】ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 54.98,
       "published_at_utc": "2026-11-27T04:34:18.454044+00:00"
-    },
-    {
-      "channel_handle": "@kurashi_trend_lab",
-      "title": "【速報図解】秋田市に日本最大級のデータセンター整備計画｜暮らし・仕事への3影響 #Shorts #ニュース解説",
-      "watch_url": "https://www.youtube.com/shorts/gUE70JKIhAc",
-      "orientation": "9:16",
-      "duration_sec": 55.06,
-      "published_at_utc": "2026-11-27T04:33:01.141550+00:00"
     }
   ],
   "history_featured": {
