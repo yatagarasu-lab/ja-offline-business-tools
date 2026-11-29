@@ -57,21 +57,38 @@ python3 invoice_2026_check.py --verify-t-number T1234567890123
 
 ---
 
-## BOOTH Official Store（ZIP即時ダウンロード・クレカ / PayPay / コンビニ決済対応）
+## Live Interactive Tool Previews / 実画面プレビュー（すべて登録不要・外部送信0バイト）
 
-検証済みのPython本体＋導入マニュアル一式をZIP形式でそのまま即時ダウンロードいただけます。
-
-- **⚡ 【NEW・¥300・Win/Mac両対応 ZIP即時DL】外部送信0バイト 個人情報(PII)1秒黒塗りHTML＆5大EC手残り・2026インボイス70%実務ツール3本パック**: https://yatagarasueye.booth.pm/items/9233199
-- **🧾 【¥980・ZIP即時DL】2026年10月インボイス80%→70%対応 Mac純正Apple Vision領収書一括OCR→会計CSV完結ツール**: https://yatagarasueye.booth.pm/items/9216534
-- **🎙️ 【¥980・ZIP即時DL】Mac完全オフライン日本語会議文字起こし＆議事録タスク自動抽出ツール（MLX Whisper）**: https://yatagarasueye.booth.pm/items/9216545
-- **🛡️ 【¥1,480・ZIP即時DL】DB破壊・パストラバーサル・個人情報漏えいを物理遮断する安全Python MCPサーバー3本構築キット**: https://yatagarasueye.booth.pm/items/9216558
-- **🚀 【¥1,480・ZIP即時DL】24GB Mac・API課金¥0 14B 75秒LoRA・日本語検索0.28秒・ウソ99.9%検閲 完全ローカルAIスターターキット**: https://yatagarasueye.booth.pm/items/9216560
+| 2026年インボイス80%→70%＆T番号検算 | メルカリ送料750円→215円 利益逆算 | ChatGPT入力前 PII 1秒黒塗り |
+| :---: | :---: | :---: |
+| ![Invoice 70% Demo](docs/assets/demos/invoice_70_demo.png) | ![Mercari Shipping Demo](docs/assets/demos/mercari_shipping_demo.png) | ![PII Redactor Demo](docs/assets/demos/pii_mask_demo.png) |
 
 ---
 
-## Detailed Guides & Ready-to-Use Offline Templates / 詳細解説・実践テンプレート（note）
+## BOOTH Official Store（1クリックZIP即時ダウンロード・クレカ / PayPay / コンビニ決済対応）
+
+検証済みの全OS完結HTML本体・Python本体＋導入マニュアル一式をZIP形式でそのまま即時ダウンロードいただけます。
+
+- **★ 【NEW・¥500・全OS 1クリック即起動】2026年10月インボイス80%→70%自動仕分け＆T番号13桁検証＆CSV台帳HTML本体＋取引先メール3選**: https://yatagarasueye.booth.pm/items/9256679
+- **★ 【NEW・¥300・全OS 1クリック即起動】メルカリ送料750円→215円 サイズ境界＆最安メルカリ便・値下げ限界ライン0.1秒逆算HTML＋撃退テンプレ10選**: https://yatagarasueye.booth.pm/items/9256681
+- **🆓 【無料¥0・全OS単体HTML】ChatGPT入力前の個人情報(PII)1秒黒塗り＆復元HTML**: https://yatagarasueye.booth.pm/items/9239348
+- **⚡ 【¥100・全OS単体HTML】2026年末 固定費・サブスク・ふるさと納税・インボイス70% 10秒一括検算チェッカー**: https://yatagarasueye.booth.pm/items/9239407
+- **⚡ 【¥300・Win/Mac両対応】外部送信0バイト 個人情報(PII)1秒黒塗りHTML＆5大EC手残り・2026インボイス70%実務ツール4点セット**: https://yatagarasueye.booth.pm/items/9233199
+- **🧾 【¥980・Mac完成アプリv2】2026年10月インボイス80%→70%対応 Mac純正Apple Vision領収書一括OCR→freee/MF/弥生CSV完結ツール**: https://yatagarasueye.booth.pm/items/9216534
+- **🎙️ 【¥980・Mac完成アプリv2】Mac完全オフライン日本語会議文字起こし＆議事録タスク自動抽出ツール（MLX Whisper）**: https://yatagarasueye.booth.pm/items/9216545
+- **🛡️ 【¥1,480・ZIP即時DL】DB破壊・パストラバーサル・個人情報漏えいを物理遮断する安全Python MCPサーバー3本構築キット**: https://yatagarasueye.booth.pm/items/9216558
+- **🚀 【¥1,480・ZIP即時DL】24GB Mac・API課金¥0 14B 75秒LoRA・日本語検索0.28秒・ウソ99.9%検閲 完全ローカルAIスターターキット**: https://yatagarasueye.booth.pm/items/9216560
+- **🏢 【法人・業務一括 ¥14,800・Stripe即時DL】全5製品オフライン完全版スイート（商用利用可・領収書発行）**: https://buy.stripe.com/cNi4gA6pVeZI9K9gkZf7i00
+
+---
+
+## Detailed Guides & Ready-to-Use Offline Templates / 詳細解説・実践テンプレート（note・PayPay即購入対応）
 
 より詳しい運用設計・ブラウザダブルクリック起動版の完全オフラインHTMLツール・24時間常駐ローカルAIパイプライン設計書は note にて公開しています。
+
+- **★ 【NEW・¥500・全OS動くHTML本体付】2026年10月インボイス「80%→70%控除」増税額＆T番号13桁チェック＆年末CSV台帳ツール＋取引先メール3選**: https://note.com/laughmakerclown/n/n2be2fbd04455
+- **★ 【NEW・¥300・全OS動く送料逆算HTML付】メルカリ送料750円→215円 サイズ境界早見表＆利益1秒逆算＋梱包ワザ15選＋値下げ撃退テンプレ10選**: https://note.com/laughmakerclown/n/n81a55459fa27
+- **💬 【¥100・スマホ1タップ即コピペ】12月の「忘年会・メルカリ値下げ・入金催促」厳選神返信40選**: https://note.com/laughmakerclown/n/ne304a8b7636d
 
 - **🔥 【NEW・¥980・pip不要・動くPython本体付】2026年10月インボイス80%→70%対応：Mac純正Apple Vision 領収書・PDF一括OCR→会計CSV＆電帳法リネーム完結ツール**: https://note.com/laughmakerclown/n/nfb413d498428
 - **🚀 【看板・¥1,480・実測コード3本付】24GB Mac・API課金¥0で「14B大型AI 75秒LoRA学習・日本語検索0.28秒・ウソ99.9%検閲」を構築する完全ローカルAIスターターキット**: https://note.com/laughmakerclown/n/n21a7bbf8b309
