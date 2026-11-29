@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-11-28T22:34:03.945326+00:00",
+  "updated_at_utc": "2026-11-29T03:35:44.792538+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@マインドハック-v1c",
+      "title": "【速報図解】ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/eBqTf5k5V1U",
+      "orientation": "9:16",
+      "duration_sec": 55.02,
+      "published_at_utc": "2026-11-29T03:34:18.411809+00:00"
+    },
     {
       "channel_handle": "@mirai_omochabako",
       "title": "【速報図解】OpenAIがAppleを反訴 AI巡り対立｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 55.06,
       "published_at_utc": "2026-11-27T04:33:01.141550+00:00"
-    },
-    {
-      "channel_handle": "@shiryo_archive_jp",
-      "title": "【一次史料で比較】なぜ物価は上がり続ける？1971年ニクソン演説と通貨ルール60秒解説 #Shorts #経済史",
-      "watch_url": "https://www.youtube.com/shorts/PzUvGl_uvHc",
-      "orientation": "9:16",
-      "duration_sec": 50.45,
-      "published_at_utc": "2026-11-26T20:21:04.383031+00:00"
     }
   ],
   "history_featured": {
