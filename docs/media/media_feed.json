@@ -1,6 +1,6 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-11-30T08:31:31.501641+00:00",
+  "updated_at_utc": "2026-11-30T12:01:41.418075+00:00",
   "live_youtube_videos": [
     {
       "channel_handle": "@mirai_omochabako",
@@ -810,9 +810,9 @@
       "source_name": "Yahoo!IT・AI",
       "impact_domain": "AI・テクノロジー",
       "impact_score": 82,
-      "title": "ゼロデイ攻撃 AI悪用で拡大恐れ",
-      "summary": "ゼロデイ攻撃 AI悪用で拡大恐れ",
-      "link": "https://news.yahoo.co.jp/pickup/6604473?source=rss",
+      "title": "AIが暗号解読のうわさ 懸念広がる",
+      "summary": "AIが暗号解読のうわさ 懸念広がる",
+      "link": "https://news.yahoo.co.jp/pickup/6604578?source=rss",
       "angles": [
         "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
         "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
