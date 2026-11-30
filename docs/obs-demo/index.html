@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none';">
+<title>StreamCraft OBS統合配信ボード（FREE 無料お試し版 v1.0）</title>
+<style>
+  :root {
+    --accent: #38bdf8;
+    --accent2: #f472b6;
+    --card-bg: rgba(15, 23, 42, 0.86);
+    --card-border: rgba(56, 189, 248, 0.72);
+    --text-main: #f8fafc;
+    --text-sub: #cbd5e1;
+    --radius: 20px;
+    --scale: 1;
+    --font-stack: "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+    --glow: 0 12px 34px rgba(0, 0, 0, 0.42), 0 0 22px rgba(56, 189, 248, 0.25);
+  }
+  /* Theme presets (Pro unlocks all 6; Free uses Simple Midnight) */
+  body[data-theme="neon"] {
+    --accent: #22d3ee; --accent2: #e879f9;
+    --card-bg: rgba(9, 13, 28, 0.88); --card-border: rgba(34, 211, 238, 0.85);
+    --text-main: #f8fafc; --text-sub: #a5f3fc;
+    --glow: 0 0 28px rgba(34, 211, 238, 0.42), 0 12px 34px rgba(0, 0, 0, 0.55);
+  }
+  body[data-theme="pastel"] {
+    --accent: #f472b6; --accent2: #a78bfa;
+    --card-bg: rgba(255, 248, 252, 0.92); --card-border: rgba(244, 114, 182, 0.85);
+    --text-main: #3b1c32; --text-sub: #7a4a6a;
+    --glow: 0 10px 28px rgba(244, 114, 182, 0.28);
+  }
+  body[data-theme="wamoder"] {
+    --accent: #dc2626; --accent2: #d97706;
+    --card-bg: rgba(28, 22, 20, 0.90); --card-border: rgba(217, 119, 6, 0.85);
+    --text-main: #fef3c7; --text-sub: #fde68a;
+    --glow: 0 12px 30px rgba(0, 0, 0, 0.55);
+  }
+  body[data-theme="retro"] {
+    --accent: #4ade80; --accent2: #facc15;
+    --card-bg: rgba(12, 16, 20, 0.94); --card-border: rgba(74, 222, 128, 0.95);
+    --text-main: #dcfce7; --text-sub: #86efac;
+    --radius: 6px;
+    --glow: 0 0 0 3px rgba(74, 222, 128, 0.28), 6px 6px 0 rgba(0, 0, 0, 0.75);
+  }
+  body[data-theme="cafe"] {
+    --accent: #b45309; --accent2: #ea580c;
+    --card-bg: rgba(255, 251, 235, 0.93); --card-border: rgba(180, 83, 9, 0.65);
+    --text-main: #451a03; --text-sub: #78350f;
+    --glow: 0 10px 26px rgba(120, 53, 15, 0.2);
+  }
+  body[data-theme="glass"] {
+    --accent: #818cf8; --accent2: #38bdf8;
+    --card-bg: rgba(15, 23, 42, 0.68); --card-border: rgba(255, 255, 255, 0.36);
+    --text-main: #ffffff; --text-sub: #e2e8f0;
+    --glow: 0 12px 36px rgba(15, 23, 42, 0.45);
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    font-family: var(--font-stack);
+    background: transparent;
+    color: var(--text-main);
+    overflow: hidden;
+  }
+  body.studio-bg {
+    background: radial-gradient(circle at 20% 20%, #1e293b 0%, #090d16 70%);
+    overflow: auto;
+  }
+  body.obs-transparent {
+    background: transparent !important;
+  }
+  body.mode-control {
+    background: #0f172a;
+    color: #f8fafc;
+    overflow: auto;
+  }
+
+  .layout {
+    display: flex;
+    gap: 18px;
+    padding: 18px;
+    min-height: 100vh;
+    align-items: flex-start;
+  }
+  body.obs-transparent .control-pane { display: none !important; }
+  body.mode-overlay .control-pane { display: none !important; }
+  body.mode-control .overlay-stage { display: none !important; }
+
+  /* Floating reveal button when control pane is hidden in unified mode */
+  .dock-toggle {
+    position: fixed; right: 14px; bottom: 14px; z-index: 9999;
+    padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.35);
+    background: rgba(15, 23, 42, 0.72); color: #fff; font-weight: 700; font-size: 12px;
+    cursor: pointer; opacity: 0.25; transition: opacity 0.2s;
+  }
+  .dock-toggle:hover { opacity: 1; }
+  body.mode-overlay .dock-toggle, body.mode-control .dock-toggle { display: none; }
+
+  /* Overlay Widget Card */
+  .overlay-stage {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    position: relative;
+  }
+  .widget-shell {
+    width: 460px;
+    transform-origin: top left;
+    transform: scale(var(--scale));
+    background: var(--card-bg);
+    border: 2.5px solid var(--card-border);
+    border-radius: var(--radius);
+    box-shadow: var(--glow);
+    backdrop-filter: blur(12px);
+    padding: 18px 20px;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.35s ease, border-color 0.35s ease, border-radius 0.3s ease;
+  }
+  .widget-shell::before {
+    content: "";
+    position: absolute; left: 0; top: 0; right: 0; height: 5px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+  }
+  .w-head {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 12px; gap: 8px;
+  }
+  .w-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 800; letter-spacing: 0.04em;
+    padding: 4px 11px; border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    color: #090d16;
+  }
+  .w-clock { font-size: 13px; font-weight: 800; color: var(--text-sub); font-variant-numeric: tabular-nums; }
+  .w-title { font-size: 20px; font-weight: 900; margin: 0 0 10px; line-height: 1.3; }
+
+  /* Setlist Module */
+  .song-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; max-height: 280px; overflow-y: auto; }
+  .song-item {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px 12px; border-radius: 11px;
+    background: rgba(148, 163, 184, 0.12);
+    border: 1px solid transparent;
+    font-size: 15px; font-weight: 700;
+    transition: all 0.25s ease;
+  }
+  .song-item.now {
+    background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 26%, transparent), color-mix(in srgb, var(--accent2) 18%, transparent));
+    border-color: var(--accent);
+    transform: translateX(4px);
+  }
+  .song-num {
+    min-width: 28px; height: 26px; border-radius: 8px;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 900;
+    background: var(--accent); color: #090d16;
+  }
+  .song-ts { margin-left: auto; font-size: 12px; color: var(--text-sub); font-variant-numeric: tabular-nums; }
+
+  /* Roulette Module */
+  .roulette-wrap { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .wheel-box { position: relative; width: 290px; height: 290px; }
+  .wheel-pointer {
+    position: absolute; top: -10px; left: 50%; transform: translateX(-50%);
+    width: 0; height: 0; z-index: 5;
+    border-left: 14px solid transparent; border-right: 14px solid transparent;
+    border-top: 26px solid var(--accent2);
+    filter: drop-shadow(0 3px 6px rgba(0,0,0,0.45));
+  }
+  canvas#wheelCanvas { width: 290px; height: 290px; display: block; }
+  .roulette-result {
+    width: 100%; text-align: center; padding: 10px 14px; border-radius: 12px;
+    background: color-mix(in srgb, var(--accent) 20%, transparent);
+    border: 2px solid var(--accent);
+    font-size: 19px; font-weight: 900; min-height: 48px;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* Talk Theme Module */
+  .talk-card {
+    padding: 18px 16px; border-radius: 14px;
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    border: 2px dashed var(--accent);
+    font-size: 23px; font-weight: 900; line-height: 1.45;
+    text-align: center; min-height: 112px;
+    display: flex; align-items: center; justify-content: center;
+    animation: popIn 0.3s ease;
+  }
+  .talk-tag {
+    margin-top: 10px; display: flex; justify-content: space-between; align-items: center;
+    font-size: 14px; font-weight: 800; color: var(--accent);
+  }
+  @keyframes popIn { from { transform: scale(0.95); opacity: 0.4; } to { transform: scale(1); opacity: 1; } }
+
+  /* Timer & Goal Gauge Module */
+  .timer-digits {
+    font-size: 64px; font-weight: 900; text-align: center;
+    font-variant-numeric: tabular-nums; letter-spacing: 0.04em;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    line-height: 1.15; margin: 4px 0 8px;
+  }
+  .timer-sub { text-align: center; font-size: 15px; font-weight: 700; color: var(--text-sub); margin-bottom: 12px; }
+  .goal-box {
+    margin-top: 10px; padding: 10px 12px; border-radius: 12px;
+    background: rgba(148, 163, 184, 0.14);
+  }
+  .goal-head { display: flex; justify-content: space-between; font-size: 13px; font-weight: 800; margin-bottom: 6px; }
+  .goal-track { width: 100%; height: 14px; border-radius: 999px; background: rgba(15, 23, 42, 0.35); overflow: hidden; }
+  .goal-fill {
+    height: 100%; width: 65%; border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    transition: width 0.4s ease;
+  }
+
+  /* Confetti Canvas */
+  canvas#fxCanvas {
+    position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 20;
+  }
+
+  /* Control Pane */
+  .control-pane {
+    width: 440px; max-width: 100%;
+    background: #111827; color: #f8fafc;
+    border: 1px solid #334155; border-radius: 16px;
+    padding: 16px; box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+    font-size: 13px;
+  }
+  .ctrl-h { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .ctrl-h h1 { margin: 0; font-size: 15px; color: #38bdf8; }
+  .tier-pill {
+    font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+    background: #0ea5e9; color: #082f49;
+  }
+  .tier-pill.pro { background: #f59e0b; color: #451a03; }
+  .sec { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 11px; margin-bottom: 10px; }
+  .sec-title { font-weight: 800; font-size: 12px; color: #94a3b8; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .btn {
+    padding: 7px 11px; border-radius: 8px; border: 1px solid #475569;
+    background: #0f172a; color: #f8fafc; font-weight: 700; font-size: 12px;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .btn:hover { border-color: #38bdf8; }
+  .btn.active { background: #0284c7; border-color: #38bdf8; color: #fff; }
+  .btn.primary { background: #10b981; border-color: #34d399; color: #022c22; }
+  .btn.gold { background: #f59e0b; border-color: #fbbf24; color: #451a03; }
+  .btn.locked { opacity: 0.55; border-style: dashed; }
+  input[type="text"], input[type="number"], textarea {
+    width: 100%; padding: 7px 9px; border-radius: 8px;
+    border: 1px solid #475569; background: #0f172a; color: #fff;
+    font-size: 12px; margin-bottom: 6px;
+  }
+  .slider-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: center; }
+  .pro-banner {
+    background: linear-gradient(135deg, #451a03, #78350f);
+    border: 1px solid #f59e0b; border-radius: 12px; padding: 11px;
+    font-size: 12px; color: #fef3c7; line-height: 1.5;
+  }
+  .pro-banner a { color: #fde047; font-weight: 800; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body class="studio-bg mode-unified" data-theme="neon">
+<div class="layout">
+  <!-- LIVE OVERLAY WIDGET (OBS BROWSER SOURCE AREA) -->
+  <div class="overlay-stage">
+    <div class="widget-shell" id="widgetShell">
+      <canvas id="fxCanvas" width="460" height="520"></canvas>
+      <div class="w-head">
+        <span class="w-badge" id="wBadge">🎤 歌枠セットリスト</span>
+        <span class="w-clock" id="wClock">00:00:00</span>
+      </div>
+
+      <!-- MODULE 1: SINGING SETLIST -->
+      <div id="mod-setlist">
+        <h2 class="w-title" id="setlistHeading">今夜の歌枠セットリスト 🎵</h2>
+        <ul class="song-list" id="songList"></ul>
+      </div>
+
+      <!-- MODULE 2: VIEWER ROULETTE -->
+      <div id="mod-roulette" class="hidden">
+        <h2 class="w-title" id="rouletteHeading">視聴者お題ルーレット 🎰</h2>
+        <div class="roulette-wrap">
+          <div class="wheel-box">
+            <div class="wheel-pointer"></div>
+            <canvas id="wheelCanvas" width="290" height="290"></canvas>
+          </div>
+          <div class="roulette-result" id="rouletteResult">ボタンを押してスタート！</div>
+        </div>
+      </div>
+
+      <!-- MODULE 3: TALK THEME -->
+      <div id="mod-talk" class="hidden">
+        <h2 class="w-title">雑談トークテーマ 💬</h2>
+        <div class="talk-card" id="talkCard">最近いちばん笑った出来事は？</div>
+        <div class="talk-tag">
+          <span id="talkHash">#雑談配信 #初見さん歓迎</span>
+          <span id="talkIdx">1 / 5</span>
+        </div>
+      </div>
+
+      <!-- MODULE 4: TIMER & GOAL GAUGE -->
+      <div id="mod-timer" class="hidden">
+        <h2 class="w-title" id="timerHeading">配信スタートまで待機中 ⏱️</h2>
+        <div class="timer-digits" id="timerDigits">05:00</div>
+        <div class="timer-sub" id="timerSub">まもなく始まります！高評価・コメントお待ちしてます</div>
+        <div class="goal-box" id="goalBox">
+          <div class="goal-head">
+            <span id="goalLabel">🎯 今日の高評価目標</span>
+            <span id="goalVal">65 / 100 (65%)</span>
+          </div>
+          <div class="goal-track"><div class="goal-fill" id="goalFill"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STREAMER GUI CONTROLLER (NO CSS EDITING NEEDED) -->
+  <aside class="control-pane" id="controlPane">
+    <div class="ctrl-h">
+      <h1>StreamCraft OBSボード</h1>
+      <span class="tier-pill ">FREE 無料お試し版 v1.0</span>
+    </div>
+
+    <div class="sec">
+      <div class="sec-title"><span>① 表示モジュール切替</span><button class="btn" id="btnObsToggle">👁️ OBS透過モード</button></div>
+      <div class="btn-row">
+        <button class="btn active" data-mod="setlist">🎤 歌枠セトリ</button>
+        <button class="btn" data-mod="timer">⏱️ タイマー</button>
+        <button class="btn locked" data-mod="roulette">🎰 ルーレット 🔒</button>
+        <button class="btn locked" data-mod="talk">💬 トークテーマ 🔒</button>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="sec-title"><span>② テーマ＆推しカラー（CSS編集ゼロ）</span><span>無料版: 1テーマ</span></div>
+      <div class="btn-row" id="themeBtns">
+        <button class="btn active" data-theme="neon">ネオン</button>
+        <button class="btn locked" data-theme="pastel">パステル🔒</button>
+        <button class="btn locked" data-theme="wamoder">和風🔒</button>
+        <button class="btn locked" data-theme="retro">レトロ🔒</button>
+        <button class="btn locked" data-theme="cafe">カフェ🔒</button>
+        <button class="btn locked" data-theme="glass">ガラス🔒</button>
+      </div>
+      <div class="slider-grid" style="margin-top:8px;">
+        <label>推し色1 <input type="color" id="pickAccent" value="#22d3ee" disabled></label>
+        <label>推し色2 <input type="color" id="pickAccent2" value="#e879f9" disabled></label>
+        <label>拡大率 <input type="range" id="rngScale" min="0.7" max="1.5" step="0.05" value="1"></label>
+        <label>角丸 <input type="range" id="rngRadius" min="4" max="32" step="2" value="20" disabled></label>
+      </div>
+    </div>
+
+    <!-- SETLIST CONTROLS -->
+    <div class="sec" id="ctrl-setlist">
+      <div class="sec-title"><span>🎤 歌枠セトリ操作</span><button class="btn primary" id="btnCopyTs">📋 YouTubeタイムスタンプコピー</button></div>
+      <div style="display:flex;gap:6px;">
+        <input type="text" id="inSong" placeholder="曲名 / アーティストを入力">
+        <button class="btn primary" id="btnAddSong" style="white-space:nowrap;">＋追加</button>
+      </div>
+      <div class="btn-row">
+        <button class="btn" id="btnPrevSong">◀ 前の曲</button>
+        <button class="btn active" id="btnNextSong">▶ 次の曲へ</button>
+        <button class="btn" id="btnResetStreamStart">🕒 開始時刻リセット</button>
+      </div>
+    </div>
+
+    <!-- TIMER CONTROLS -->
+    <div class="sec hidden" id="ctrl-timer">
+      <div class="sec-title"><span>⏱️ タイマー＆目標ゲージ操作</span></div>
+      <div class="btn-row" style="margin-bottom:6px;">
+        <button class="btn primary" id="btnTimerStart">▶ 開始</button>
+        <button class="btn" id="btnTimerPause">⏸ 停止</button>
+        <button class="btn" data-preset-sec="300">5分待機</button>
+        <button class="btn" data-preset-sec="1500">25分作業</button>
+      </div>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <input type="number" id="inGoalCur" value="65" style="width:76px;" disabled>
+        <span>/</span>
+        <input type="number" id="inGoalMax" value="100" style="width:76px;" disabled>
+        <button class="btn gold" id="btnGoalPlus" disabled>＋10達成！</button>
+      </div>
+    </div>
+
+    <!-- ROULETTE CONTROLS -->
+    <div class="sec hidden" id="ctrl-roulette">
+      <div class="sec-title"><span>🎰 ルーレット操作</span><label><input type="checkbox" id="chkExclude"> 当たりを自動除外</label></div>
+      <textarea id="txtRoulette" rows="4">歌1曲リクエスト&#10;モノマネ披露&#10;早口言葉チャレンジ&#10;初見さんへ全力挨拶&#10;罰ゲーム：語尾ににゃん&#10;神回スクショタイム</textarea>
+      <div class="btn-row">
+        <button class="btn gold" id="btnSpin">🎰 ルーレットを回す！</button>
+        <button class="btn" id="btnResetWheel">項目リセット</button>
+      </div>
+    </div>
+
+    <!-- TALK CONTROLS -->
+    <div class="sec hidden" id="ctrl-talk">
+      <div class="sec-title"><span>💬 トークテーマ操作</span></div>
+      <input type="text" id="inTalkHash" value="#雑談配信 #初見さん歓迎">
+      <textarea id="txtTalk" rows="4">最近いちばん笑った出来事は？&#10;今月買ってよかったベストバイ&#10;深夜に食べたくなる罪深いグルメ&#10;リスナーにおすすめしたい神アニメ&#10;次の記念配信でやってみたい企画</textarea>
+      <div class="btn-row">
+        <button class="btn primary" id="btnNextTalk">▶ 次のお題へ</button>
+        <button class="btn" id="btnRandTalk">🎲 ランダム抽選</button>
+      </div>
+    </div>
+
+    <div class="sec hidden">
+      <div class="sec-title"><span>💾 プリセット保存＆復元（PRO限定）</span></div>
+      <div class="btn-row">
+        <button class="btn" id="btnExportJson">⬇ 設定JSON保存</button>
+        <button class="btn" id="btnSfxToggle">🔊 効果音 ON</button>
+      </div>
+    </div>
+
+    <div class="pro-banner " id="proBanner">
+      <strong>🔒 フル機能版（¥500・買い切り・商用/収益化配信OK）で全解放！</strong><br>
+      ・パステル/和風/レトロ/カフェ/ガラスの全6テーマ＆推しカラー自由設定<br>
+      ・視聴者お題ルーレット（紙吹雪＆効果音＆除外モード）＋トークテーマ＋目標ゲージ<br>
+      ▶ <a id="proLink" href="https://yatagarasueye.booth.pm/items/9264953" target="_blank" rel="noopener noreferrer">BOOTHでフル機能版（¥500）を見る</a> ｜ <a href="https://yatagarasueye.booth.pm/items/9264956" target="_blank" rel="noopener noreferrer">無料ZIPをDL（¥0）</a>
+    </div>
+  </aside>
+</div>
+<button class="dock-toggle" id="btnShowDock">⚙️ 操作パネル表示 / OBS透過切替</button>
+
+<script>
+(() => {
+  const IS_PRO = false;
+  const MODE = "unified";
+  const BOOTH_PRO_URL = "https://yatagarasueye.booth.pm/items/9264953";
+  const CHANNEL_NAME = "streamcraft_obs_v1";
+  const STORE_KEY = "streamcraft_obs_state_v1";
+  const bc = ("BroadcastChannel" in window) ? new BroadcastChannel(CHANNEL_NAME) : null;
+
+  const defaultState = {
+    mod: "setlist",
+    theme: "neon",
+    accent: "#22d3ee",
+    accent2: "#e879f9",
+    customColors: false,
+    scale: 1,
+    radius: 20,
+    sfx: true,
+    streamStartMs: Date.now(),
+    songs: [
+      { title: "夜に駆ける / YOASOBI", ts: "00:00" },
+      { title: "アイドル / YOASOBI", ts: "04:18" },
+      { title: "怪獣の花唄 / Vaundy", ts: "08:45" },
+      { title: "晩餐歌 / tuki.", ts: "13:10" }
+    ],
+    songIdx: 1,
+    timerSec: 300,
+    timerRunning: false,
+    goalCur: 65,
+    goalMax: 100,
+    rouletteItems: ["歌1曲リクエスト","モノマネ披露","早口言葉チャレンジ","初見さんへ全力挨拶","語尾ににゃん縛り","スクショタイム"],
+    rouletteAngle: 0,
+    rouletteWinner: "ボタンを押してスタート！",
+    talkItems: ["最近いちばん笑った出来事は？","今月買ってよかったベストバイ","深夜に食べたくなる罪深いグルメ","リスナーにおすすめしたい神アニメ","次の記念配信でやってみたい企画"],
+    talkIdx: 0,
+    talkHash: "#雑談配信 #初見さん歓迎"
+  };
+
+  let state = loadState();
+  function loadState() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+      if (saved && typeof saved === "object") {
+        const merged = Object.assign({}, defaultState, saved);
+        if (!IS_PRO && merged.mod !== "setlist" && merged.mod !== "timer") merged.mod = "setlist";
+        if (!IS_PRO) merged.theme = "neon";
+        return merged;
+      }
+    } catch (_e) {}
+    return JSON.parse(JSON.stringify(defaultState));
+  }
+  function saveAndSync() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (_e) {}
+    if (bc) { try { bc.postMessage(state); } catch (_e) {} }
+    renderAll();
+  }
+  if (bc) {
+    bc.onmessage = (ev) => {
+      if (ev.data && typeof ev.data === "object") {
+        state = Object.assign({}, defaultState, ev.data);
+        renderAll();
+      }
+    };
+  }
+  window.addEventListener("storage", (ev) => {
+    if (ev.key === STORE_KEY && ev.newValue) {
+      try { state = Object.assign({}, defaultState, JSON.parse(ev.newValue)); renderAll(); } catch (_e) {}
+    }
+  });
+
+  // URL param support: ?obs=1 forces transparent overlay immediately
+  const params = new URLSearchParams(location.search);
+  if (params.get("obs") === "1" || MODE === "overlay") {
+    document.body.classList.remove("studio-bg");
+    document.body.classList.add("obs-transparent");
+  }
+
+  // Web Audio crisp retro blip / fanfare (zero external audio files!)
+  let audioCtx = null;
+  function playTone(freq, dur, type) {
+    if (!state.sfx || !IS_PRO) return;
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!audioCtx) audioCtx = new AC();
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = type || "triangle";
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+      osc.connect(gain); gain.connect(audioCtx.destination);
+      osc.start(); osc.stop(audioCtx.currentTime + dur);
+    } catch (_e) {}
+  }
+  function playFanfare() {
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => setTimeout(() => playTone(f, 0.22, "triangle"), i * 90));
+  }
+
+  // Lightweight confetti burst
+  function burstConfetti() {
+    const cv = document.getElementById("fxCanvas");
+    if (!cv) return;
+    const ctx = cv.getContext("2d");
+    const colors = ["#22d3ee", "#f472b6", "#facc15", "#4ade80", "#a78bfa"];
+    const parts = Array.from({length: 42}, () => ({
+      x: 230, y: 210,
+      vx: (Math.random() - 0.5) * 11, vy: (Math.random() - 0.9) * 11,
+      c: colors[Math.floor(Math.random() * colors.length)],
+      s: 5 + Math.random() * 6, life: 45
+    }));
+    function step() {
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      let alive = false;
+      parts.forEach(p => {
+        if (p.life <= 0) return;
+        alive = true;
+        p.x += p.vx; p.y += p.vy; p.vy += 0.35; p.life -= 1;
+        ctx.fillStyle = p.c;
+        ctx.fillRect(p.x, p.y, p.s, p.s * 0.6);
+      });
+      if (alive) requestAnimationFrame(step);
+      else ctx.clearRect(0, 0, cv.width, cv.height);
+    }
+    step();
+  }
+
+  function drawWheel(angleRad) {
+    const cv = document.getElementById("wheelCanvas");
+    if (!cv) return;
+    const ctx = cv.getContext("2d");
+    const items = state.rouletteItems.length ? state.rouletteItems : ["項目を追加してください"];
+    const n = items.length;
+    const cx = 145, cy = 145, r = 136;
+    const palette = ["#0ea5e9", "#ec4899", "#8b5cf6", "#10b981", "#f59e0b", "#ef4444", "#06b6d4", "#6366f1"];
+    ctx.clearRect(0, 0, 290, 290);
+    const arc = (Math.PI * 2) / n;
+    for (let i = 0; i < n; i++) {
+      const a0 = angleRad + i * arc - Math.PI / 2;
+      const a1 = a0 + arc;
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.arc(cx, cy, r, a0, a1);
+      ctx.closePath();
+      ctx.fillStyle = palette[i % palette.length];
+      ctx.fill();
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(a0 + arc / 2);
+      ctx.textAlign = "right";
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 13px sans-serif";
+      const label = items[i].length > 9 ? items[i].slice(0, 9) + "…" : items[i];
+      ctx.fillText(label, r - 12, 5);
+      ctx.restore();
+    }
+    ctx.beginPath();
+    ctx.arc(cx, cy, 20, 0, Math.PI * 2);
+    ctx.fillStyle = "#0f172a";
+    ctx.fill();
+    ctx.strokeStyle = "#ffffff";
+    ctx.lineWidth = 3;
+    ctx.stroke();
+  }
+
+  function formatMmSs(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const m = Math.floor(s / 60), r = s % 60;
+    return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
+  }
+
+  function formatElapsed() {
+    const sec = Math.max(0, Math.floor((Date.now() - state.streamStartMs) / 1000));
+    const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+    return h > 0
+      ? String(h).padStart(2,"0") + ":" + String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0")
+      : String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  }
+
+  function renderAll() {
+    document.body.setAttribute("data-theme", IS_PRO ? state.theme : "neon");
+    const root = document.documentElement.style;
+    root.setProperty("--scale", String(state.scale || 1));
+    if (IS_PRO) {
+      root.setProperty("--radius", (state.radius || 20) + "px");
+      if (state.customColors) {
+        root.setProperty("--accent", state.accent);
+        root.setProperty("--accent2", state.accent2);
+      } else {
+        root.removeProperty("--accent");
+        root.removeProperty("--accent2");
+      }
+    }
+
+    const modTitles = {
+      setlist: "🎤 歌枠セットリスト",
+      roulette: "🎰 視聴者ルーレット",
+      talk: "💬 雑談トークテーマ",
+      timer: "⏱️ 配信タイマー＆目標"
+    };
+    const badgeEl = document.getElementById("wBadge");
+    if (badgeEl) badgeEl.textContent = modTitles[state.mod] || modTitles.setlist;
+
+    ["setlist","roulette","talk","timer"].forEach(m => {
+      const el = document.getElementById("mod-" + m);
+      if (el) el.classList.toggle("hidden", m !== state.mod);
+      const cel = document.getElementById("ctrl-" + m);
+      if (cel) cel.classList.toggle("hidden", m !== state.mod);
+    });
+
+    document.querySelectorAll("[data-mod]").forEach(b => {
+      b.classList.toggle("active", b.getAttribute("data-mod") === state.mod);
+    });
+    document.querySelectorAll("#themeBtns [data-theme]").forEach(b => {
+      b.classList.toggle("active", b.getAttribute("data-theme") === state.theme);
+    });
+
+    // Render setlist
+    const sl = document.getElementById("songList");
+    if (sl) {
+      sl.innerHTML = "";
+      state.songs.forEach((s, i) => {
+        const li = document.createElement("li");
+        li.className = "song-item" + (i === state.songIdx ? " now" : "");
+        const nSpan = document.createElement("span");
+        nSpan.className = "song-num";
+        nSpan.textContent = i === state.songIdx ? "▶" : String(i + 1);
+        const tSpan = document.createElement("span");
+        tSpan.textContent = s.title;
+        const tsSpan = document.createElement("span");
+        tsSpan.className = "song-ts";
+        tsSpan.textContent = s.ts;
+        li.append(nSpan, tSpan, tsSpan);
+        sl.appendChild(li);
+      });
+    }
+
+    // Render roulette
+    drawWheel(state.rouletteAngle || 0);
+    const rr = document.getElementById("rouletteResult");
+    if (rr) rr.textContent = state.rouletteWinner;
+
+    // Render talk
+    const tc = document.getElementById("talkCard");
+    if (tc && state.talkItems.length) {
+      const ti = ((state.talkIdx % state.talkItems.length) + state.talkItems.length) % state.talkItems.length;
+      tc.textContent = state.talkItems[ti];
+      const tidx = document.getElementById("talkIdx");
+      if (tidx) tidx.textContent = (ti + 1) + " / " + state.talkItems.length;
+    }
+    const th = document.getElementById("talkHash");
+    if (th) th.textContent = state.talkHash;
+
+    // Render timer & goal
+    const td = document.getElementById("timerDigits");
+    if (td) td.textContent = formatMmSs(state.timerSec);
+    const gb = document.getElementById("goalBox");
+    if (gb) {
+      gb.classList.toggle("hidden", !IS_PRO);
+      const pct = Math.min(100, Math.round((state.goalCur / Math.max(1, state.goalMax)) * 100));
+      const gv = document.getElementById("goalVal");
+      const gf = document.getElementById("goalFill");
+      if (gv) gv.textContent = state.goalCur + " / " + state.goalMax + " (" + pct + "%)";
+      if (gf) gf.style.width = pct + "%";
+    }
+  }
+
+  // Live clock + countdown tick
+  setInterval(() => {
+    const now = new Date();
+    const clk = document.getElementById("wClock");
+    if (clk) clk.textContent = now.toTimeString().slice(0, 8);
+    if (state.timerRunning && state.timerSec > 0) {
+      state.timerSec -= 1;
+      if (state.timerSec === 0) {
+        state.timerRunning = false;
+        playFanfare();
+        burstConfetti();
+      }
+      saveAndSync();
+    }
+  }, 1000);
+
+  // Event bindings
+  document.querySelectorAll("[data-mod]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const m = btn.getAttribute("data-mod");
+      if (!IS_PRO && (m === "roulette" || m === "talk")) {
+        const pb = document.getElementById("proBanner");
+        if (pb) { pb.style.outline = "3px solid #fde047"; setTimeout(() => pb.style.outline = "", 1200); }
+        return;
+      }
+      state.mod = m;
+      playTone(660, 0.08);
+      saveAndSync();
+    });
+  });
+
+  document.querySelectorAll("#themeBtns [data-theme]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const t = btn.getAttribute("data-theme");
+      if (!IS_PRO && t !== "neon") return;
+      state.theme = t;
+      state.customColors = false;
+      playTone(740, 0.08);
+      saveAndSync();
+    });
+  });
+
+  const toggleObs = () => {
+    document.body.classList.toggle("obs-transparent");
+    document.body.classList.toggle("studio-bg");
+  };
+  const btnObs = document.getElementById("btnObsToggle");
+  const btnDock = document.getElementById("btnShowDock");
+  if (btnObs) btnObs.addEventListener("click", toggleObs);
+  if (btnDock) btnDock.addEventListener("click", toggleObs);
+
+  const pick1 = document.getElementById("pickAccent");
+  const pick2 = document.getElementById("pickAccent2");
+  if (pick1 && IS_PRO) pick1.addEventListener("input", e => { state.accent = e.target.value; state.customColors = true; saveAndSync(); });
+  if (pick2 && IS_PRO) pick2.addEventListener("input", e => { state.accent2 = e.target.value; state.customColors = true; saveAndSync(); });
+  const rSc = document.getElementById("rngScale");
+  if (rSc) rSc.addEventListener("input", e => { state.scale = Number(e.target.value); saveAndSync(); });
+  const rRd = document.getElementById("rngRadius");
+  if (rRd && IS_PRO) rRd.addEventListener("input", e => { state.radius = Number(e.target.value); saveAndSync(); });
+
+  // Setlist controls
+  const btnAdd = document.getElementById("btnAddSong");
+  if (btnAdd) btnAdd.addEventListener("click", () => {
+    const inp = document.getElementById("inSong");
+    const v = (inp.value || "").trim();
+    if (!v) return;
+    state.songs.push({ title: v, ts: formatElapsed() });
+    state.songIdx = state.songs.length - 1;
+    inp.value = "";
+    playTone(880, 0.09);
+    saveAndSync();
+  });
+  const btnPrev = document.getElementById("btnPrevSong");
+  if (btnPrev) btnPrev.addEventListener("click", () => {
+    if (!state.songs.length) return;
+    state.songIdx = Math.max(0, state.songIdx - 1);
+    saveAndSync();
+  });
+  const btnNext = document.getElementById("btnNextSong");
+  if (btnNext) btnNext.addEventListener("click", () => {
+    if (!state.songs.length) return;
+    state.songIdx = Math.min(state.songs.length - 1, state.songIdx + 1);
+    playTone(784, 0.08);
+    saveAndSync();
+  });
+  const btnResetStart = document.getElementById("btnResetStreamStart");
+  if (btnResetStart) btnResetStart.addEventListener("click", () => { state.streamStartMs = Date.now(); saveAndSync(); });
+  const btnCopyTs = document.getElementById("btnCopyTs");
+  if (btnCopyTs) btnCopyTs.addEventListener("click", () => {
+    const txt = "🎵 セットリスト\n" + state.songs.map(s => s.ts + " " + s.title).join("\n");
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
+    btnCopyTs.textContent = "✅ コピー完了！";
+    setTimeout(() => btnCopyTs.textContent = "📋 YouTubeタイムスタンプコピー", 1800);
+  });
+
+  // Timer & Goal controls
+  const bTs = document.getElementById("btnTimerStart");
+  if (bTs) bTs.addEventListener("click", () => { state.timerRunning = true; saveAndSync(); });
+  const bTp = document.getElementById("btnTimerPause");
+  if (bTp) bTp.addEventListener("click", () => { state.timerRunning = false; saveAndSync(); });
+  document.querySelectorAll("[data-preset-sec]").forEach(b => {
+    b.addEventListener("click", () => { state.timerSec = Number(b.getAttribute("data-preset-sec")); state.timerRunning = false; saveAndSync(); });
+  });
+  const inGc = document.getElementById("inGoalCur");
+  const inGm = document.getElementById("inGoalMax");
+  const bGp = document.getElementById("btnGoalPlus");
+  if (inGc && IS_PRO) inGc.addEventListener("input", e => { state.goalCur = Math.max(0, Number(e.target.value)); saveAndSync(); });
+  if (inGm && IS_PRO) inGm.addEventListener("input", e => { state.goalMax = Math.max(1, Number(e.target.value)); saveAndSync(); });
+  if (bGp && IS_PRO) bGp.addEventListener("click", () => {
+    state.goalCur += 10;
+    if (inGc) inGc.value = String(state.goalCur);
+    if (state.goalCur >= state.goalMax) { playFanfare(); burstConfetti(); } else playTone(880, 0.1);
+    saveAndSync();
+  });
+
+  // Roulette spin animation
+  let spinning = false;
+  const btnSpin = document.getElementById("btnSpin");
+  if (btnSpin && IS_PRO) btnSpin.addEventListener("click", () => {
+    if (spinning) return;
+    const ta = document.getElementById("txtRoulette");
+    const lines = (ta ? ta.value : "").split("\n").map(x => x.trim()).filter(Boolean);
+    if (lines.length < 2) return;
+    state.rouletteItems = lines;
+    spinning = true;
+    const startAngle = state.rouletteAngle || 0;
+    const spinDelta = Math.PI * 8 + Math.random() * Math.PI * 4;
+    const dur = 2400;
+    const t0 = performance.now();
+    state.rouletteWinner = "抽選中… 🎲";
+    saveAndSync();
+    function anim(now) {
+      const p = Math.min(1, (now - t0) / dur);
+      const ease = 1 - Math.pow(1 - p, 3);
+      state.rouletteAngle = startAngle + spinDelta * ease;
+      drawWheel(state.rouletteAngle);
+      if (p < 1) {
+        requestAnimationFrame(anim);
+      } else {
+        spinning = false;
+        const n = state.rouletteItems.length;
+        const norm = (((-state.rouletteAngle) % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2);
+        const winIdx = Math.floor(norm / ((Math.PI * 2) / n)) % n;
+        const winText = state.rouletteItems[winIdx];
+        state.rouletteWinner = "🎉 " + winText + "！";
+        const chk = document.getElementById("chkExclude");
+        if (chk && chk.checked && state.rouletteItems.length > 2) {
+          state.rouletteItems.splice(winIdx, 1);
+          if (ta) ta.value = state.rouletteItems.join("\n");
+        }
+        playFanfare();
+        burstConfetti();
+        saveAndSync();
+      }
+    }
+    requestAnimationFrame(anim);
+  });
+  const btnRw = document.getElementById("btnResetWheel");
+  if (btnRw && IS_PRO) btnRw.addEventListener("click", () => {
+    state.rouletteItems = defaultState.rouletteItems.slice();
+    const ta = document.getElementById("txtRoulette");
+    if (ta) ta.value = state.rouletteItems.join("\n");
+    state.rouletteWinner = "ボタンを押してスタート！";
+    saveAndSync();
+  });
+
+  // Talk theme controls
+  const bNt = document.getElementById("btnNextTalk");
+  const bRt = document.getElementById("btnRandTalk");
+  const syncTalkInputs = () => {
+    const ta = document.getElementById("txtTalk");
+    const ih = document.getElementById("inTalkHash");
+    if (ta) {
+      const lns = ta.value.split("\n").map(x => x.trim()).filter(Boolean);
+      if (lns.length) state.talkItems = lns;
+    }
+    if (ih) state.talkHash = ih.value;
+  };
+  if (bNt && IS_PRO) bNt.addEventListener("click", () => { syncTalkInputs(); state.talkIdx += 1; playTone(660, 0.08); saveAndSync(); });
+  if (bRt && IS_PRO) bRt.addEventListener("click", () => { syncTalkInputs(); state.talkIdx = Math.floor(Math.random() * state.talkItems.length); playTone(780, 0.1); saveAndSync(); });
+
+  // Preset export & SFX toggle
+  const bExp = document.getElementById("btnExportJson");
+  if (bExp && IS_PRO) bExp.addEventListener("click", () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], {type: "application/json"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "streamcraft_obs_preset.json";
+    a.click();
+  });
+  const bSfx = document.getElementById("btnSfxToggle");
+  if (bSfx && IS_PRO) bSfx.addEventListener("click", () => {
+    state.sfx = !state.sfx;
+    bSfx.textContent = state.sfx ? "🔊 効果音 ON" : "🔇 効果音 OFF";
+    saveAndSync();
+  });
+
+  // Expose deterministic test hook for Playwright animated GIF capture
+  window.__streamcraftDemo = {
+    setView: (mod, theme, winnerText) => {
+      state.mod = mod;
+      if (IS_PRO) state.theme = theme;
+      if (winnerText) state.rouletteWinner = winnerText;
+      state.rouletteAngle = (state.rouletteAngle || 0) + 1.1;
+      saveAndSync();
+    },
+    burst: () => burstConfetti(),
+  };
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

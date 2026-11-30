@@ -5,6 +5,7 @@
 月額固定費0円・外部通信0バイト・Python標準ライブラリのみで動作する、個人事業主・EC物販セラー・開発者向けの実務CLIツール集です。
 
 🌐 **今すぐブラウザで無料体験（登録不要・外部送信0バイト / Free Instant Browser Demos）:**
+- 🎬 **【NEW・VTuber/配信者向け】StreamCraft OBS統合配信ボード 無料ライブプレビュー（歌枠セトリ・ルーレット・トーク・タイマー・CSS編集ゼロ）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/obs-demo/
 - 🚀 **クリーン公式オフラインWebツール集 (JP / EN・CSP外部通信遮断)**: https://yatagarasu-lab.github.io/ja-offline-business-tools/
 - 📺 **公式メディア＆学びのハブ（一次史料歴史アニメ・毎日自動更新の速報図解）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/media/
 - 💴 **営業電話ゼロ・無料3大キャッシュ試算（相続・法人化インボイス70%・店舗MEO）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/asp-sim/
@@ -69,6 +70,8 @@ python3 invoice_2026_check.py --verify-t-number T1234567890123
 
 検証済みの全OS完結HTML本体・Python本体＋導入マニュアル一式をZIP形式でそのまま即時ダウンロードいただけます。
 
+- **🎬 【NEW・¥0 無料お試し版・OBS/HTML】StreamCraft OBS統合配信ボード（歌枠セトリ＆YouTubeタイムスタンプ自動生成＋待機タイマー・Win/Mac・CSS編集ゼロ）**: https://yatagarasueye.booth.pm/items/9264956
+- **🚀 【NEW・¥500 PRO全機能版・収益化配信OK】StreamCraft OBS統合配信ボード（セトリ＋紙吹雪ルーレット＋トーク＋タイマー＋全6テーマ＆推し色自由・OBS 2画面同期）**: https://yatagarasueye.booth.pm/items/9264953
 - **★ 【NEW・¥500・全OS 1クリック即起動】2026年10月インボイス80%→70%自動仕分け＆T番号13桁検証＆CSV台帳HTML本体＋取引先メール3選**: https://yatagarasueye.booth.pm/items/9256679
 - **★ 【NEW・¥300・全OS 1クリック即起動】メルカリ送料750円→215円 サイズ境界＆最安メルカリ便・値下げ限界ライン0.1秒逆算HTML＋撃退テンプレ10選**: https://yatagarasueye.booth.pm/items/9256681
 - **🆓 【無料¥0・全OS単体HTML】ChatGPT入力前の個人情報(PII)1秒黒塗り＆復元HTML**: https://yatagarasueye.booth.pm/items/9239348
@@ -86,6 +89,7 @@ python3 invoice_2026_check.py --verify-t-number T1234567890123
 
 より詳しい運用設計・ブラウザダブルクリック起動版の完全オフラインHTMLツール・24時間常駐ローカルAIパイプライン設計書は note にて公開しています。
 
+- **📱 【NEW・¥298・スマホ10分完結・PC不要】メルカリ「いいね止まり・売れ残り」を7日で動かす原因診断＆値付け採点表＋AI出品プロンプト＆値下げ・苦情撃退神返信20選**: https://note.com/laughmakerclown/n/n4845b5cf3de7
 - **★ 【NEW・¥500・全OS動くHTML本体付】2026年10月インボイス「80%→70%控除」増税額＆T番号13桁チェック＆年末CSV台帳ツール＋取引先メール3選**: https://note.com/laughmakerclown/n/n2be2fbd04455
 - **★ 【NEW・¥300・全OS動く送料逆算HTML付】メルカリ送料750円→215円 サイズ境界早見表＆利益1秒逆算＋梱包ワザ15選＋値下げ撃退テンプレ10選**: https://note.com/laughmakerclown/n/n81a55459fa27
 - **💬 【¥100・スマホ1タップ即コピペ】12月の「忘年会・メルカリ値下げ・入金催促」厳選神返信40選**: https://note.com/laughmakerclown/n/ne304a8b7636d
