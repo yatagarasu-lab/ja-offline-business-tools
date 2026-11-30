@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none';">
+<title>StreamCraft OBS配信ウィジェット4点ボード（FREE 無料お試し版 v1.0）</title>
+<style>
+  :root {
+    --accent: #38bdf8;
+    --accent2: #f472b6;
+    --card-bg: rgba(9, 13, 28, 0.90);
+    --card-border: rgba(34, 211, 238, 0.85);
+    --text-main: #f8fafc;
+    --text-sub: #a5f3fc;
+    --radius: 20px;
+    --scale: 1;
+    --font-stack: "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+    --glow: 0 0 28px rgba(34, 211, 238, 0.40), 0 12px 34px rgba(0, 0, 0, 0.55);
+  }
+  body[data-theme="neon"] {
+    --accent: #22d3ee; --accent2: #e879f9;
+    --card-bg: rgba(9, 13, 28, 0.90); --card-border: rgba(34, 211, 238, 0.85);
+    --text-main: #f8fafc; --text-sub: #a5f3fc;
+  }
+  body[data-theme="pastel"] {
+    --accent: #f472b6; --accent2: #a78bfa;
+    --card-bg: rgba(255, 248, 252, 0.93); --card-border: rgba(244, 114, 182, 0.88);
+    --text-main: #3b1c32; --text-sub: #7a4a6a;
+    --glow: 0 10px 28px rgba(244, 114, 182, 0.28);
+  }
+  body[data-theme="wamoder"] {
+    --accent: #dc2626; --accent2: #d97706;
+    --card-bg: rgba(28, 22, 20, 0.92); --card-border: rgba(217, 119, 6, 0.88);
+    --text-main: #fef3c7; --text-sub: #fde68a;
+  }
+  body[data-theme="retro"] {
+    --accent: #4ade80; --accent2: #facc15;
+    --card-bg: rgba(12, 16, 20, 0.95); --card-border: rgba(74, 222, 128, 0.95);
+    --text-main: #dcfce7; --text-sub: #86efac;
+    --radius: 6px;
+  }
+  body[data-theme="cafe"] {
+    --accent: #b45309; --accent2: #ea580c;
+    --card-bg: rgba(255, 251, 235, 0.94); --card-border: rgba(180, 83, 9, 0.72);
+    --text-main: #451a03; --text-sub: #78350f;
+  }
+  body[data-theme="glass"] {
+    --accent: #818cf8; --accent2: #38bdf8;
+    --card-bg: rgba(15, 23, 42, 0.72); --card-border: rgba(255, 255, 255, 0.38);
+    --text-main: #ffffff; --text-sub: #e2e8f0;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    font-family: var(--font-stack);
+    background: transparent; color: var(--text-main); overflow: hidden;
+  }
+  body.studio-bg {
+    background: radial-gradient(circle at 20% 20%, #1e293b 0%, #090d16 70%);
+    overflow: auto;
+  }
+  body.obs-transparent { background: transparent !important; }
+  body.mode-control { background: #0f172a; color: #f8fafc; overflow: auto; }
+  .layout { display: flex; gap: 18px; padding: 18px; min-height: 100vh; align-items: flex-start; }
+  body.obs-transparent .control-pane, body.mode-overlay .control-pane { display: none !important; }
+  body.mode-control .overlay-stage { display: none !important; }
+
+  .dock-toggle {
+    position: fixed; right: 14px; bottom: 14px; z-index: 9999;
+    padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.35);
+    background: rgba(15, 23, 42, 0.74); color: #fff; font-weight: 700; font-size: 12px;
+    cursor: pointer; opacity: 0.25; transition: opacity 0.2s;
+  }
+  .dock-toggle:hover { opacity: 1; }
+  body.mode-overlay .dock-toggle, body.mode-control .dock-toggle { display: none; }
+
+  .overlay-stage { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+  .widget-shell {
+    width: 480px;
+    transform-origin: top left; transform: scale(var(--scale));
+    background: var(--card-bg); border: 2.5px solid var(--card-border);
+    border-radius: var(--radius); box-shadow: var(--glow);
+    backdrop-filter: blur(12px); padding: 18px 20px; position: relative; overflow: hidden;
+  }
+  .widget-shell::before {
+    content: ""; position: absolute; left: 0; top: 0; right: 0; height: 5px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+  }
+  canvas#fxCanvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 20; }
+  .w-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .w-badge {
+    font-size: 12px; font-weight: 800; padding: 4px 11px; border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2)); color: #090d16;
+  }
+  .w-sub { font-size: 13px; font-weight: 800; color: var(--text-sub); font-variant-numeric: tabular-nums; }
+  .w-title { font-size: 21px; font-weight: 900; margin: 0 0 12px; line-height: 1.3; }
+
+  /* Widget 1: Goal Gauge */
+  .goal-nums { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+  .goal-big {
+    font-size: 46px; font-weight: 900; font-variant-numeric: tabular-nums;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .goal-pct { font-size: 24px; font-weight: 900; color: var(--accent); }
+  .goal-track { width: 100%; height: 22px; border-radius: 999px; background: rgba(148, 163, 184, 0.22); overflow: hidden; border: 1px solid var(--card-border); }
+  .goal-fill { height: 100%; width: 72%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width 0.4s cubic-bezier(.22,1,.36,1); }
+  .goal-note { margin-top: 10px; font-size: 14px; font-weight: 700; color: var(--text-sub); }
+
+  /* Widget 2: Live Multi Counter */
+  .counter-stage {
+    text-align: center; padding: 14px 12px; border-radius: 16px;
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    border: 2px solid var(--accent);
+  }
+  .counter-val {
+    font-size: 68px; font-weight: 900; line-height: 1.1; font-variant-numeric: tabular-nums;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .counter-unit { font-size: 17px; font-weight: 800; color: var(--text-sub); margin-top: 4px; }
+  .counter-mini-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  .counter-mini { padding: 8px 10px; border-radius: 10px; background: rgba(148, 163, 184, 0.14); font-size: 13px; font-weight: 800; display: flex; justify-content: space-between; }
+
+  /* Widget 3: Breaking Scrolling Ticker */
+  .ticker-box {
+    border-radius: 14px; padding: 14px 16px;
+    background: color-mix(in srgb, var(--accent) 16%, transparent);
+    border: 2px solid var(--accent); overflow: hidden;
+  }
+  .ticker-tag {
+    display: inline-block; padding: 3px 10px; border-radius: 6px;
+    background: var(--accent2); color: #090d16; font-weight: 900; font-size: 12px; margin-bottom: 8px;
+  }
+  .ticker-marquee {
+    white-space: nowrap; overflow: hidden; font-size: 21px; font-weight: 900;
+  }
+  .ticker-inner {
+    display: inline-block; padding-left: 8px;
+    animation: tickerSlide 14s linear infinite;
+  }
+  @keyframes tickerSlide {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+  .ticker-static { margin-top: 10px; font-size: 13px; font-weight: 700; color: var(--text-sub); }
+
+  /* Widget 4: BGM Now Playing */
+  .bgm-card {
+    display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 16px;
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    border: 2px solid var(--card-border);
+  }
+  .eq-bars { display: flex; align-items: flex-end; gap: 4px; height: 46px; padding: 4px 8px; border-radius: 10px; background: rgba(15, 23, 42, 0.45); }
+  .eq-bar { width: 7px; border-radius: 4px; background: linear-gradient(180deg, var(--accent2), var(--accent)); animation: eqPulse 0.9s ease-in-out infinite alternate; }
+  .eq-bar:nth-child(2) { animation-delay: 0.2s; }
+  .eq-bar:nth-child(3) { animation-delay: 0.45s; }
+  .eq-bar:nth-child(4) { animation-delay: 0.15s; }
+  @keyframes eqPulse { from { height: 10px; } to { height: 38px; } }
+  .bgm-track { font-size: 20px; font-weight: 900; line-height: 1.3; }
+  .bgm-artist { font-size: 14px; font-weight: 700; color: var(--text-sub); margin-top: 4px; }
+
+  /* Control Pane */
+  .control-pane {
+    width: 440px; max-width: 100%; background: #111827; color: #f8fafc;
+    border: 1px solid #334155; border-radius: 16px; padding: 16px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.45); font-size: 13px;
+  }
+  .ctrl-h { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .ctrl-h h1 { margin: 0; font-size: 15px; color: #38bdf8; }
+  .tier-pill { font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: #0ea5e9; color: #082f49; }
+  .tier-pill.pro { background: #f59e0b; color: #451a03; }
+  .sec { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 11px; margin-bottom: 10px; }
+  .sec-title { font-weight: 800; font-size: 12px; color: #94a3b8; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .btn {
+    padding: 7px 11px; border-radius: 8px; border: 1px solid #475569;
+    background: #0f172a; color: #f8fafc; font-weight: 700; font-size: 12px; cursor: pointer;
+  }
+  .btn.active { background: #0284c7; border-color: #38bdf8; color: #fff; }
+  .btn.primary { background: #10b981; border-color: #34d399; color: #022c22; }
+  .btn.gold { background: #f59e0b; border-color: #fbbf24; color: #451a03; }
+  .btn.locked { opacity: 0.55; border-style: dashed; }
+  input[type="text"], input[type="number"] {
+    width: 100%; padding: 7px 9px; border-radius: 8px; border: 1px solid #475569;
+    background: #0f172a; color: #fff; font-size: 12px; margin-bottom: 6px;
+  }
+  .slider-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: center; }
+  .pro-banner {
+    background: linear-gradient(135deg, #451a03, #78350f); border: 1px solid #f59e0b;
+    border-radius: 12px; padding: 11px; font-size: 12px; color: #fef3c7; line-height: 1.5;
+  }
+  .pro-banner a { color: #fde047; font-weight: 800; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body class="studio-bg mode-unified" data-theme="neon">
+<div class="layout">
+  <div class="overlay-stage">
+    <div class="widget-shell" id="widgetShell">
+      <canvas id="fxCanvas" width="480" height="360"></canvas>
+      <div class="w-head">
+        <span class="w-badge" id="wBadge">🎯 目標プログレスゲージ</span>
+        <span class="w-sub" id="wSub">LIVE SYNC</span>
+      </div>
+
+      <!-- WIDGET 1: GOAL GAUGE -->
+      <div id="w-goal">
+        <h2 class="w-title" id="goalTitle">チャンネル登録 1,000人チャレンジ！</h2>
+        <div class="goal-nums">
+          <span class="goal-big" id="goalBig">720 / 1,000</span>
+          <span class="goal-pct" id="goalPct">72%</span>
+        </div>
+        <div class="goal-track"><div class="goal-fill" id="goalFill"></div></div>
+        <div class="goal-note" id="goalNote">達成まであと 280！高評価・登録ありがとう！</div>
+      </div>
+
+      <!-- WIDGET 2: LIVE COUNTER -->
+      <div id="w-counter" class="hidden">
+        <h2 class="w-title" id="cntTitle">耐久配信デス数 / 連勝カウンター 🔥</h2>
+        <div class="counter-stage">
+          <div class="counter-val" id="cntVal">12</div>
+          <div class="counter-unit" id="cntUnit">回（現在チャレンジ中）</div>
+        </div>
+        <div class="counter-mini-row">
+          <div class="counter-mini"><span>🏆 自己ベスト</span><span id="cntBest">25</span></div>
+          <div class="counter-mini"><span>⏱️ 本日合計</span><span id="cntTotal">12</span></div>
+        </div>
+      </div>
+
+      <!-- WIDGET 3: BREAKING TICKER -->
+      <div id="w-ticker" class="hidden">
+        <h2 class="w-title">お知らせ＆速報テロップ 📢</h2>
+        <div class="ticker-box">
+          <span class="ticker-tag" id="tickerTag">● NEWS / お知らせ</span>
+          <div class="ticker-marquee"><span class="ticker-inner" id="tickerInner">今夜22時から歌枠リクエスト企画を開催！高評価＆コメント大歓迎！　★　今夜22時から歌枠リクエスト企画を開催！高評価＆コメント大歓迎！</span></div>
+        </div>
+        <div class="ticker-static" id="tickerSub">初見さん大歓迎！ハッシュタグ #配信感想 でポストしてね</div>
+      </div>
+
+      <!-- WIDGET 4: BGM NOW PLAYING -->
+      <div id="w-bgm" class="hidden">
+        <h2 class="w-title">BGM Now Playing 🎵</h2>
+        <div class="bgm-card">
+          <div class="eq-bars" aria-hidden="true">
+            <div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div><div class="eq-bar"></div>
+          </div>
+          <div>
+            <div class="bgm-track" id="bgmTrack">Midnight Lo-Fi Chill Beats</div>
+            <div class="bgm-artist" id="bgmArtist">Artist: StreamCraft Studio ／ ♪ 配信BGM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <aside class="control-pane" id="controlPane">
+    <div class="ctrl-h">
+      <h1>StreamCraft ウィジェット4点</h1>
+      <span class="tier-pill ">FREE 無料お試し版 v1.0</span>
+    </div>
+
+    <div class="sec">
+      <div class="sec-title"><span>① ウィジェット切替</span><button class="btn" id="btnObsToggle">👁️ OBS透過モード</button></div>
+      <div class="btn-row">
+        <button class="btn active" data-mod="goal">🎯 目標ゲージ</button>
+        <button class="btn" data-mod="counter">🔥 カウンター</button>
+        <button class="btn locked" data-mod="ticker">📢 速報テロップ 🔒</button>
+        <button class="btn locked" data-mod="bgm">🎵 BGM表示 🔒</button>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="sec-title"><span>② テーマ＆推しカラー（CSS編集ゼロ）</span><span>無料版: 1テーマ</span></div>
+      <div class="btn-row">
+        <button class="btn active" data-theme="neon">ネオン</button>
+        <button class="btn locked" data-theme="pastel">パステル🔒</button>
+        <button class="btn locked" data-theme="wamoder">和風🔒</button>
+        <button class="btn locked" data-theme="retro">レトロ🔒</button>
+        <button class="btn locked" data-theme="cafe">カフェ🔒</button>
+        <button class="btn locked" data-theme="glass">ガラス🔒</button>
+      </div>
+      <div class="slider-grid" style="margin-top:8px;">
+        <label>推し色1 <input type="color" id="pickAccent" value="#22d3ee" disabled></label>
+        <label>推し色2 <input type="color" id="pickAccent2" value="#e879f9" disabled></label>
+        <label>拡大率 <input type="range" id="rngScale" min="0.7" max="1.5" step="0.05" value="1"></label>
+        <label>角丸 <input type="range" id="rngRadius" min="4" max="32" step="2" value="20" disabled></label>
+      </div>
+    </div>
+
+    <div class="sec" id="ctrl-goal">
+      <div class="sec-title"><span>🎯 目標ゲージ操作</span></div>
+      <input type="text" id="inGoalTitle" value="チャンネル登録 1,000人チャレンジ！">
+      <div class="btn-row">
+        <button class="btn primary" id="btnGoalP1">＋1</button>
+        <button class="btn primary" id="btnGoalP10">＋10</button>
+        <button class="btn gold" id="btnGoalP50">＋50 🎉</button>
+        <button class="btn" id="btnGoalM1">−1</button>
+      </div>
+    </div>
+
+    <div class="sec hidden" id="ctrl-counter">
+      <div class="sec-title"><span>🔥 カウンター操作</span></div>
+      <input type="text" id="inCntTitle" value="耐久配信デス数 / 連勝カウンター 🔥">
+      <div class="btn-row">
+        <button class="btn primary" id="btnCntP1">＋1 カウント</button>
+        <button class="btn" id="btnCntM1">−1</button>
+        <button class="btn" id="btnCntReset">0リセット</button>
+      </div>
+    </div>
+
+    <div class="sec hidden" id="ctrl-ticker">
+      <div class="sec-title"><span>📢 速報テロップ操作</span></div>
+      <input type="text" id="inTickerText" value="今夜22時から歌枠リクエスト企画を開催！高評価＆コメント大歓迎！">
+      <input type="text" id="inTickerSub" value="初見さん大歓迎！ハッシュタグ #配信感想 でポストしてね">
+      <button class="btn primary" id="btnTickerApply">テロップ即時反映</button>
+    </div>
+
+    <div class="sec hidden" id="ctrl-bgm">
+      <div class="sec-title"><span>🎵 BGM表示操作</span></div>
+      <input type="text" id="inBgmTrack" value="Midnight Lo-Fi Chill Beats">
+      <input type="text" id="inBgmArtist" value="Artist: StreamCraft Studio ／ ♪ 配信BGM">
+      <button class="btn primary" id="btnBgmApply">曲名を反映</button>
+    </div>
+
+    <div class="pro-banner " id="proBanner">
+      <strong>🔒 PRO フル機能版（¥500・買い切り・商用/収益化配信OK）で全解放！</strong><br>
+      ・流れる速報テロップ＋イコライザー付BGM曲名表示＋達成紙吹雪エフェクト<br>
+      ・パステル/和風/レトロ/カフェ/ガラスの全6テーマ＆推しカラーRGB自由設定<br>
+      ▶ <a id="proLink" href="https://yatagarasueye.booth.pm/items/9265960" target="_blank" rel="noopener noreferrer">BOOTHでPROフル機能版（¥500）を見る</a> ｜ <a href="https://yatagarasueye.booth.pm/items/9265963" target="_blank" rel="noopener noreferrer">無料ZIPをDL（¥0）</a>
+    </div>
+  </aside>
+</div>
+<button class="dock-toggle" id="btnShowDock">⚙️ 操作パネル表示 / OBS透過切替</button>
+
+<script>
+(() => {
+  const IS_PRO = false;
+  const MODE = "unified";
+  const BOOTH_PRO_URL = "https://yatagarasueye.booth.pm/items/9265960";
+  const CHANNEL_NAME = "streamcraft_obs_widgets_v1";
+  const STORE_KEY = "streamcraft_obs_widgets_state_v1";
+  const bc = ("BroadcastChannel" in window) ? new BroadcastChannel(CHANNEL_NAME) : null;
+
+  const defaultState = {
+    mod: "goal",
+    theme: "neon",
+    accent: "#22d3ee",
+    accent2: "#e879f9",
+    customColors: false,
+    scale: 1,
+    radius: 20,
+    goalTitle: "チャンネル登録 1,000人チャレンジ！",
+    goalCur: 720,
+    goalMax: 1000,
+    cntTitle: "耐久配信デス数 / 連勝カウンター 🔥",
+    cntVal: 12,
+    cntBest: 25,
+    tickerText: "今夜22時から歌枠リクエスト企画を開催！高評価＆コメント大歓迎！",
+    tickerSub: "初見さん大歓迎！ハッシュタグ #配信感想 でポストしてね",
+    bgmTrack: "Midnight Lo-Fi Chill Beats",
+    bgmArtist: "Artist: StreamCraft Studio ／ ♪ 配信BGM"
+  };
+
+  function loadState() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+      if (saved && typeof saved === "object") {
+        const merged = Object.assign({}, defaultState, saved);
+        if (!IS_PRO && merged.mod !== "goal" && merged.mod !== "counter") merged.mod = "goal";
+        if (!IS_PRO) merged.theme = "neon";
+        return merged;
+      }
+    } catch (_e) {}
+    return JSON.parse(JSON.stringify(defaultState));
+  }
+  let state = loadState();
+  function saveAndSync() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (_e) {}
+    if (bc) { try { bc.postMessage(state); } catch (_e) {} }
+    renderAll();
+  }
+  if (bc) {
+    bc.onmessage = (ev) => {
+      if (ev.data && typeof ev.data === "object") {
+        state = Object.assign({}, defaultState, ev.data);
+        renderAll();
+      }
+    };
+  }
+  const params = new URLSearchParams(location.search);
+  if (params.get("obs") === "1" || MODE === "overlay") {
+    document.body.classList.remove("studio-bg");
+    document.body.classList.add("obs-transparent");
+  }
+
+  function burstConfetti() {
+    const cv = document.getElementById("fxCanvas");
+    if (!cv) return;
+    const ctx = cv.getContext("2d");
+    const colors = ["#22d3ee", "#f472b6", "#facc15", "#4ade80", "#a78bfa"];
+    const parts = Array.from({length: 36}, () => ({
+      x: 240, y: 160,
+      vx: (Math.random() - 0.5) * 11, vy: (Math.random() - 0.9) * 10,
+      c: colors[Math.floor(Math.random() * colors.length)],
+      s: 5 + Math.random() * 5, life: 40
+    }));
+    function step() {
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      let alive = false;
+      parts.forEach(p => {
+        if (p.life <= 0) return;
+        alive = true;
+        p.x += p.vx; p.y += p.vy; p.vy += 0.35; p.life -= 1;
+        ctx.fillStyle = p.c;
+        ctx.fillRect(p.x, p.y, p.s, p.s * 0.6);
+      });
+      if (alive) requestAnimationFrame(step);
+      else ctx.clearRect(0, 0, cv.width, cv.height);
+    }
+    step();
+  }
+
+  function renderAll() {
+    document.body.dataset.theme = IS_PRO ? state.theme : "neon";
+    const root = document.documentElement;
+    root.style.setProperty("--scale", String(state.scale));
+    root.style.setProperty("--radius", (IS_PRO ? state.radius : 20) + "px");
+    if (IS_PRO && state.customColors) {
+      root.style.setProperty("--accent", state.accent);
+      root.style.setProperty("--accent2", state.accent2);
+    } else {
+      root.style.removeProperty("--accent");
+      root.style.removeProperty("--accent2");
+    }
+
+    const badges = {
+      goal: "🎯 目標プログレスゲージ",
+      counter: "🔥 配信ライブカウンター",
+      ticker: "📢 速報・お知らせテロップ",
+      bgm: "🎵 BGM Now Playing"
+    };
+    const wb = document.getElementById("wBadge");
+    if (wb) wb.textContent = badges[state.mod] || badges.goal;
+
+    ["goal", "counter", "ticker", "bgm"].forEach(m => {
+      const el = document.getElementById("w-" + m);
+      if (el) el.classList.toggle("hidden", state.mod !== m);
+      const ce = document.getElementById("ctrl-" + m);
+      if (ce) ce.classList.toggle("hidden", state.mod !== m);
+    });
+    document.querySelectorAll("button[data-mod]").forEach(b => b.classList.toggle("active", b.dataset.mod === state.mod));
+    document.querySelectorAll("button[data-theme]").forEach(b => b.classList.toggle("active", b.dataset.theme === (IS_PRO ? state.theme : "neon")));
+
+    const pct = Math.min(100, Math.round((state.goalCur / Math.max(1, state.goalMax)) * 100));
+    const rem = Math.max(0, state.goalMax - state.goalCur);
+    document.getElementById("goalTitle").textContent = state.goalTitle;
+    document.getElementById("goalBig").textContent = `${state.goalCur.toLocaleString()} / ${state.goalMax.toLocaleString()}`;
+    document.getElementById("goalPct").textContent = `${pct}%`;
+    document.getElementById("goalFill").style.width = `${pct}%`;
+    document.getElementById("goalNote").textContent = rem === 0 ? "🎉 目標達成おめでとうございます！！" : `達成まであと ${rem.toLocaleString()}！高評価・登録ありがとう！`;
+
+    document.getElementById("cntTitle").textContent = state.cntTitle;
+    document.getElementById("cntVal").textContent = String(state.cntVal);
+    document.getElementById("cntBest").textContent = String(Math.max(state.cntBest, state.cntVal));
+    document.getElementById("cntTotal").textContent = String(state.cntVal);
+
+    document.getElementById("tickerInner").textContent = `${state.tickerText}　★　${state.tickerText}`;
+    document.getElementById("tickerSub").textContent = state.tickerSub;
+    document.getElementById("bgmTrack").textContent = state.bgmTrack;
+    document.getElementById("bgmArtist").textContent = state.bgmArtist;
+  }
+
+  function promptUpgrade(feat) {
+    const ban = document.getElementById("proBanner");
+    if (ban) {
+      ban.scrollIntoView({behavior: "smooth", block: "nearest"});
+      ban.style.boxShadow = "0 0 0 3px #facc15";
+      setTimeout(() => { ban.style.boxShadow = ""; }, 1200);
+    }
+    const pl = document.getElementById("proLink");
+    if (pl) pl.textContent = `🔒「${feat}」はBOOTH PRO版（¥500）で解放 → 開く`;
+  }
+
+  document.querySelectorAll("button[data-mod]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const m = btn.dataset.mod;
+      if (!IS_PRO && (m === "ticker" || m === "bgm")) { promptUpgrade(btn.textContent.trim()); return; }
+      state.mod = m;
+      saveAndSync();
+    });
+  });
+  document.querySelectorAll("button[data-theme]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const th = btn.dataset.theme;
+      if (!IS_PRO && th !== "neon") { promptUpgrade(btn.textContent.trim()); return; }
+      state.theme = th;
+      state.customColors = false;
+      saveAndSync();
+    });
+  });
+
+  const toggleObs = () => {
+    const on = document.body.classList.toggle("obs-transparent");
+    document.body.classList.toggle("studio-bg", !on);
+  };
+  document.getElementById("btnObsToggle")?.addEventListener("click", toggleObs);
+  document.getElementById("btnShowDock")?.addEventListener("click", toggleObs);
+
+  document.getElementById("pickAccent")?.addEventListener("input", (e) => { if (!IS_PRO) return; state.accent = e.target.value; state.customColors = true; saveAndSync(); });
+  document.getElementById("pickAccent2")?.addEventListener("input", (e) => { if (!IS_PRO) return; state.accent2 = e.target.value; state.customColors = true; saveAndSync(); });
+  document.getElementById("rngScale")?.addEventListener("input", (e) => { state.scale = parseFloat(e.target.value) || 1; saveAndSync(); });
+  document.getElementById("rngRadius")?.addEventListener("input", (e) => { if (!IS_PRO) return; state.radius = parseInt(e.target.value, 10) || 20; saveAndSync(); });
+
+  document.getElementById("inGoalTitle")?.addEventListener("input", (e) => { state.goalTitle = e.target.value; saveAndSync(); });
+  document.getElementById("btnGoalP1")?.addEventListener("click", () => { state.goalCur += 1; saveAndSync(); });
+  document.getElementById("btnGoalP10")?.addEventListener("click", () => { state.goalCur += 10; saveAndSync(); });
+  document.getElementById("btnGoalP50")?.addEventListener("click", () => { state.goalCur += 50; if (IS_PRO) burstConfetti(); saveAndSync(); });
+  document.getElementById("btnGoalM1")?.addEventListener("click", () => { state.goalCur = Math.max(0, state.goalCur - 1); saveAndSync(); });
+
+  document.getElementById("inCntTitle")?.addEventListener("input", (e) => { state.cntTitle = e.target.value; saveAndSync(); });
+  document.getElementById("btnCntP1")?.addEventListener("click", () => { state.cntVal += 1; saveAndSync(); });
+  document.getElementById("btnCntM1")?.addEventListener("click", () => { state.cntVal = Math.max(0, state.cntVal - 1); saveAndSync(); });
+  document.getElementById("btnCntReset")?.addEventListener("click", () => { state.cntVal = 0; saveAndSync(); });
+
+  document.getElementById("btnTickerApply")?.addEventListener("click", () => {
+    if (!IS_PRO) return;
+    state.tickerText = document.getElementById("inTickerText").value;
+    state.tickerSub = document.getElementById("inTickerSub").value;
+    saveAndSync();
+  });
+  document.getElementById("btnBgmApply")?.addEventListener("click", () => {
+    if (!IS_PRO) return;
+    state.bgmTrack = document.getElementById("inBgmTrack").value;
+    state.bgmArtist = document.getElementById("inBgmArtist").value;
+    saveAndSync();
+  });
+
+  window.__streamcraftWidgetsDemo = {
+    setView: (mod, theme) => {
+      state.mod = mod;
+      if (IS_PRO) state.theme = theme;
+      saveAndSync();
+    },
+    burst: () => burstConfetti(),
+  };
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

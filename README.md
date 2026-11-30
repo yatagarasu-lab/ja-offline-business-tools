@@ -6,6 +6,7 @@
 
 🌐 **今すぐブラウザで無料体験（登録不要・外部送信0バイト / Free Instant Browser Demos）:**
 - 🎬 **【NEW・VTuber/配信者向け】StreamCraft OBS統合配信ボード 無料ライブプレビュー（歌枠セトリ・ルーレット・トーク・タイマー・CSS編集ゼロ）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/obs-demo/
+- 🎯 **【NEW・VTuber/配信者向け】StreamCraft OBS配信ウィジェット4点 無料ライブプレビュー（目標ゲージ・耐久カウンター・速報テロップ・BGM表示）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/obs-widgets-demo/
 - 🚀 **クリーン公式オフラインWebツール集 (JP / EN・CSP外部通信遮断)**: https://yatagarasu-lab.github.io/ja-offline-business-tools/
 - 📺 **公式メディア＆学びのハブ（一次史料歴史アニメ・毎日自動更新の速報図解）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/media/
 - 💴 **営業電話ゼロ・無料3大キャッシュ試算（相続・法人化インボイス70%・店舗MEO）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/asp-sim/
@@ -72,6 +73,8 @@ python3 invoice_2026_check.py --verify-t-number T1234567890123
 
 - **🎬 【NEW・¥0 無料お試し版・OBS/HTML】StreamCraft OBS統合配信ボード（歌枠セトリ＆YouTubeタイムスタンプ自動生成＋待機タイマー・Win/Mac・CSS編集ゼロ）**: https://yatagarasueye.booth.pm/items/9264956
 - **🚀 【NEW・¥500 PRO全機能版・収益化配信OK】StreamCraft OBS統合配信ボード（セトリ＋紙吹雪ルーレット＋トーク＋タイマー＋全6テーマ＆推し色自由・OBS 2画面同期）**: https://yatagarasueye.booth.pm/items/9264953
+- **🎯 【NEW・¥0 無料お試し版・OBS/HTML】StreamCraft OBS配信ウィジェット（目標プログレスゲージ＆耐久ライブカウンター・Win/Mac・背景透過）**: https://yatagarasueye.booth.pm/items/9265963
+- **🔥 【NEW・¥500 PRO全機能版・収益化配信OK】StreamCraft OBS配信ウィジェット4点ボード（目標ゲージ＋耐久カウンター＋速報テロップ＋BGM曲名表示＋6テーマ）**: https://yatagarasueye.booth.pm/items/9265960
 - **★ 【NEW・¥500・全OS 1クリック即起動】2026年10月インボイス80%→70%自動仕分け＆T番号13桁検証＆CSV台帳HTML本体＋取引先メール3選**: https://yatagarasueye.booth.pm/items/9256679
 - **★ 【NEW・¥300・全OS 1クリック即起動】メルカリ送料750円→215円 サイズ境界＆最安メルカリ便・値下げ限界ライン0.1秒逆算HTML＋撃退テンプレ10選**: https://yatagarasueye.booth.pm/items/9256681
 - **🆓 【無料¥0・全OS単体HTML】ChatGPT入力前の個人情報(PII)1秒黒塗り＆復元HTML**: https://yatagarasueye.booth.pm/items/9239348
