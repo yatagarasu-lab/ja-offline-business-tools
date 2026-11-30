@@ -1,6 +1,6 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-11-30T03:31:45.360228+00:00",
+  "updated_at_utc": "2026-11-30T08:31:31.501641+00:00",
   "live_youtube_videos": [
     {
       "channel_handle": "@mirai_omochabako",
@@ -797,9 +797,9 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "家計・物価",
       "impact_score": 82,
-      "title": "飲食料品 春にかけ値上げラッシュ",
-      "summary": "飲食料品 春にかけ値上げラッシュ",
-      "link": "https://news.yahoo.co.jp/pickup/6604515?source=rss",
+      "title": "餃子の王将が苦境 値上げでも減益",
+      "summary": "餃子の王将が苦境 値上げでも減益",
+      "link": "https://news.yahoo.co.jp/pickup/6604547?source=rss",
       "angles": [
         "① 家計の固定費への直撃：値上げ・金利・制度変更は年間数万円単位の手残り差を生む",
         "② 放置損を防ぐチェック：控除・補助・契約プランの見直し期限を早めに確認するのが鉄則",
