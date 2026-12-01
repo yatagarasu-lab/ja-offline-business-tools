@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-01T12:01:36.608906+00:00",
+  "updated_at_utc": "2026-12-01T22:34:14.049521+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@マインドハック-v1c",
+      "title": "【速報図解】コメ値下がり でもモチ値上げなぜ｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/bi94EOSHKy4",
+      "orientation": "9:16",
+      "duration_sec": 55.06,
+      "published_at_utc": "2026-12-01T22:33:13.728157+00:00"
+    },
     {
       "channel_handle": "@マインドハック-v1c",
       "title": "【速報図解】餃子の王将が苦境 値上げでも減益｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 40.19,
       "published_at_utc": "2026-11-27T04:38:09.890756+00:00"
-    },
-    {
-      "channel_handle": "@AI_Money_Labc",
-      "title": "【2026年10月改正】インボイス80%→70%控除で個人事業主・法人の手残りがいくら減る？60秒図解 #Shorts #インボイス制度",
-      "watch_url": "https://www.youtube.com/shorts/r1zuU79UgMY",
-      "orientation": "9:16",
-      "duration_sec": 43.1,
-      "published_at_utc": "2026-11-27T04:36:52.702237+00:00"
     }
   ],
   "history_featured": {
