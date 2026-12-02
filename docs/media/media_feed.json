@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-01T22:34:14.049521+00:00",
+  "updated_at_utc": "2026-12-02T03:35:14.796713+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@mirai_omochabako",
+      "title": "【速報図解】K-POP界に激震 AI歌手の曲が1位｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/BNo5SVqjtfg",
+      "orientation": "9:16",
+      "duration_sec": 55.02,
+      "published_at_utc": "2026-12-02T03:34:00.813612+00:00"
+    },
     {
       "channel_handle": "@マインドハック-v1c",
       "title": "【速報図解】コメ値下がり でもモチ値上げなぜ｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 36.73,
       "published_at_utc": "2026-11-27T04:39:31.133785+00:00"
-    },
-    {
-      "channel_handle": "@AI_Money_Labc",
-      "title": "【不動産投資の罠】表面利回り10%でも赤字転落する「デッドクロスと金利+1%」の現実を60秒図解 #Shorts #資産防衛",
-      "watch_url": "https://www.youtube.com/shorts/s4etqfBjbYM",
-      "orientation": "9:16",
-      "duration_sec": 40.19,
-      "published_at_utc": "2026-11-27T04:38:09.890756+00:00"
     }
   ],
   "history_featured": {
@@ -794,25 +794,25 @@
       ]
     },
     {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "家計・物価",
-      "impact_score": 82,
-      "title": "コメ値下がり でもモチ値上げなぜ",
-      "summary": "コメ値下がり でもモチ値上げなぜ",
-      "link": "https://news.yahoo.co.jp/pickup/6604693?source=rss",
-      "angles": [
-        "① 家計の固定費への直撃：値上げ・金利・制度変更は年間数万円単位の手残り差を生む",
-        "② 放置損を防ぐチェック：控除・補助・契約プランの見直し期限を早めに確認するのが鉄則",
-        "③ 企業・働き方への影響：物価と金利の動きは賃上げ・採用・副業単価にも波及する"
-      ]
-    },
-    {
       "source_name": "Yahoo!IT・AI",
       "impact_domain": "AI・テクノロジー",
       "impact_score": 82,
       "title": "K-POP界に激震 AI歌手の曲が1位",
       "summary": "K-POP界に激震 AI歌手の曲が1位",
       "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
+      "angles": [
+        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
+        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
+        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
+      ]
+    },
+    {
+      "source_name": "Yahoo!IT・AI",
+      "impact_domain": "AI・テクノロジー",
+      "impact_score": 82,
+      "title": "AIが暗号解読のうわさ 懸念広がる",
+      "summary": "AIが暗号解読のうわさ 懸念広がる",
+      "link": "https://news.yahoo.co.jp/pickup/6604578?source=rss",
       "angles": [
         "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
         "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
