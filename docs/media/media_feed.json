@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-02T03:35:14.796713+00:00",
+  "updated_at_utc": "2026-12-02T08:34:02.282352+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@mirai_omochabako",
+      "title": "【速報図解】AIが暗号解読のうわさ 懸念広がる｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/Vpa5y0pnrK0",
+      "orientation": "9:16",
+      "duration_sec": 55.02,
+      "published_at_utc": "2026-12-02T08:33:05.023501+00:00"
+    },
     {
       "channel_handle": "@mirai_omochabako",
       "title": "【速報図解】K-POP界に激震 AI歌手の曲が1位｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "16:9",
       "duration_sec": 600.9,
       "published_at_utc": "2026-11-27T04:41:15.562401+00:00"
-    },
-    {
-      "channel_handle": "@mirai_omochabako",
-      "title": "【情報漏えい対策】ChatGPTに仕事メールを貼る前に「外部送信0バイト」で1秒黒塗りする無料ワザ #Shorts #ChatGPT #AI活用",
-      "watch_url": "https://www.youtube.com/shorts/H4n_s-3AfL0",
-      "orientation": "9:16",
-      "duration_sec": 36.73,
-      "published_at_utc": "2026-11-27T04:39:31.133785+00:00"
     }
   ],
   "history_featured": {
