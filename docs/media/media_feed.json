@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-03T08:34:07.753497+00:00",
+  "updated_at_utc": "2026-12-03T12:04:13.056243+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@mirai_omochabako",
+      "title": "【速報図解】馬喰町駅事件 AIの画像がSNS拡散｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/I_uUOlJnMLs",
+      "orientation": "9:16",
+      "duration_sec": 55.06,
+      "published_at_utc": "2026-12-03T12:03:12.197220+00:00"
+    },
     {
       "channel_handle": "@マインドハック-v1c",
       "title": "【速報図解】ガソリン価格 3日から補助金縮小｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 55.02,
       "published_at_utc": "2026-11-27T21:10:06.023895+00:00"
-    },
-    {
-      "channel_handle": "@kurashi_trend_lab",
-      "title": "【速報図解】食料品の消費税減税 ねらいは カギを握る片山財務相に聞く｜暮らし・仕事への3影響 #Shorts #ニュース解説",
-      "watch_url": "https://www.youtube.com/shorts/U-UTwpwWSNQ",
-      "orientation": "9:16",
-      "duration_sec": 54.98,
-      "published_at_utc": "2026-11-27T09:32:32.106740+00:00"
     }
   ],
   "history_featured": {
@@ -797,9 +797,9 @@
       "source_name": "Yahoo!IT・AI",
       "impact_domain": "AI・テクノロジー",
       "impact_score": 82,
-      "title": "K-POP界に激震 AI歌手の曲が1位",
-      "summary": "K-POP界に激震 AI歌手の曲が1位",
-      "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
+      "title": "馬喰町駅事件 AIの画像がSNS拡散",
+      "summary": "馬喰町駅事件 AIの画像がSNS拡散",
+      "link": "https://news.yahoo.co.jp/pickup/6604955?source=rss",
       "angles": [
         "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
         "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
@@ -810,9 +810,9 @@
       "source_name": "Yahoo!IT・AI",
       "impact_domain": "AI・テクノロジー",
       "impact_score": 82,
-      "title": "AIが暗号解読のうわさ 懸念広がる",
-      "summary": "AIが暗号解読のうわさ 懸念広がる",
-      "link": "https://news.yahoo.co.jp/pickup/6604578?source=rss",
+      "title": "K-POP界に激震 AI歌手の曲が1位",
+      "summary": "K-POP界に激震 AI歌手の曲が1位",
+      "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
       "angles": [
         "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
         "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
