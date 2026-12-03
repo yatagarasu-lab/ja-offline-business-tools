@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-02T22:30:06.971490+00:00",
+  "updated_at_utc": "2026-12-03T03:35:35.163849+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@マインドハック-v1c",
+      "title": "【速報図解】日銀が追加利上げの公算 1.5%に｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/QxCRlIZrW6Q",
+      "orientation": "9:16",
+      "duration_sec": 55.02,
+      "published_at_utc": "2026-12-03T03:34:11.620385+00:00"
+    },
     {
       "channel_handle": "@mirai_omochabako",
       "title": "【速報図解】AIが暗号解読のうわさ 懸念広がる｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 55.01,
       "published_at_utc": "2026-11-27T04:42:32.735369+00:00"
-    },
-    {
-      "channel_handle": "@shiryo_archive_jp",
-      "title": "【一次史料で比較】AIは本当に仕事を奪うのか？印刷機・蒸気機関・電気・PC・AI「5大技術革命」の一次統計【漫画アニメ解説】",
-      "watch_url": "https://www.youtube.com/watch?v=phkEEwMnB7Y",
-      "orientation": "16:9",
-      "duration_sec": 600.9,
-      "published_at_utc": "2026-11-27T04:41:15.562401+00:00"
     }
   ],
   "history_featured": {
