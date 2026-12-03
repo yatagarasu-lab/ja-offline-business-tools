@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-03T12:04:13.056243+00:00",
+  "updated_at_utc": "2026-12-03T22:35:45.318816+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@mirai_omochabako",
+      "title": "【速報図解】AI玩具 子に贈る前に考えたい点｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/u6lc_lydw3k",
+      "orientation": "9:16",
+      "duration_sec": 55.02,
+      "published_at_utc": "2026-12-03T22:33:53.201744+00:00"
+    },
     {
       "channel_handle": "@mirai_omochabako",
       "title": "【速報図解】馬喰町駅事件 AIの画像がSNS拡散｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "16:9",
       "duration_sec": 495.93,
       "published_at_utc": "2026-11-27T21:15:29.723858+00:00"
-    },
-    {
-      "channel_handle": "@AI_Money_Labc",
-      "title": "【速報図解】公的年金積立金運用実績 四半期として過去最高の黒字 GPIF｜暮らし・仕事への3影響 #Shorts #ニュース解説",
-      "watch_url": "https://www.youtube.com/shorts/dGr_ib-gB90",
-      "orientation": "9:16",
-      "duration_sec": 55.02,
-      "published_at_utc": "2026-11-27T21:10:06.023895+00:00"
     }
   ],
   "history_featured": {
@@ -797,9 +797,9 @@
       "source_name": "Yahoo!IT・AI",
       "impact_domain": "AI・テクノロジー",
       "impact_score": 82,
-      "title": "馬喰町駅事件 AIの画像がSNS拡散",
-      "summary": "馬喰町駅事件 AIの画像がSNS拡散",
-      "link": "https://news.yahoo.co.jp/pickup/6604955?source=rss",
+      "title": "AI玩具 子に贈る前に考えたい点",
+      "summary": "AI玩具 子に贈る前に考えたい点",
+      "link": "https://news.yahoo.co.jp/pickup/6604960?source=rss",
       "angles": [
         "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
         "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
@@ -810,9 +810,9 @@
       "source_name": "Yahoo!IT・AI",
       "impact_domain": "AI・テクノロジー",
       "impact_score": 82,
-      "title": "K-POP界に激震 AI歌手の曲が1位",
-      "summary": "K-POP界に激震 AI歌手の曲が1位",
-      "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
+      "title": "馬喰町駅事件 AIの画像がSNS拡散",
+      "summary": "馬喰町駅事件 AIの画像がSNS拡散",
+      "link": "https://news.yahoo.co.jp/pickup/6604955?source=rss",
       "angles": [
         "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
         "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
