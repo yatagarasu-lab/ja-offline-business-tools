@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-03T03:35:35.163849+00:00",
+  "updated_at_utc": "2026-12-03T08:34:07.753497+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@マインドハック-v1c",
+      "title": "【速報図解】ガソリン価格 3日から補助金縮小｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/RSPw1gueF-I",
+      "orientation": "9:16",
+      "duration_sec": 55.06,
+      "published_at_utc": "2026-12-03T08:33:05.174354+00:00"
+    },
     {
       "channel_handle": "@マインドハック-v1c",
       "title": "【速報図解】日銀が追加利上げの公算 1.5%に｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 54.98,
       "published_at_utc": "2026-11-27T09:32:32.106740+00:00"
-    },
-    {
-      "channel_handle": "@shiryo_archive_jp",
-      "title": "【一次統計で検証】AIに仕事が奪われるは本当？自動織機・ATM・MIT研究60秒解説 #Shorts #AI #歴史解説",
-      "watch_url": "https://www.youtube.com/shorts/nJCQzkPuLTc",
-      "orientation": "9:16",
-      "duration_sec": 55.01,
-      "published_at_utc": "2026-11-27T04:42:32.735369+00:00"
     }
   ],
   "history_featured": {
