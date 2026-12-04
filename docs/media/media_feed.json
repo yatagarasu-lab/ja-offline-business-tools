@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-04T08:33:34.956686+00:00",
+  "updated_at_utc": "2026-12-04T12:04:11.757091+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@AI_Money_Labc",
+      "title": "【速報図解】過熱する「NISAブーム」背景は｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/UAQn_y-Rzww",
+      "orientation": "9:16",
+      "duration_sec": 55.06,
+      "published_at_utc": "2026-12-04T12:02:29+00:00"
+    },
     {
       "channel_handle": "@mirai_omochabako",
       "title": "【速報図解】赤字のクールジャパン機構 廃止へ｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 43.59,
       "published_at_utc": "2026-11-27T21:18:22.461412+00:00"
-    },
-    {
-      "channel_handle": "@ロストヒストリー",
-      "title": "【江戸金融の衝撃】世界最古の先物取引所はウォール街ではなく大阪だった！60秒古文書解説 #Shorts #歴史解説",
-      "watch_url": "https://www.youtube.com/shorts/HaF47m2pRA4",
-      "orientation": "9:16",
-      "duration_sec": 53.9,
-      "published_at_utc": "2026-11-27T21:16:52.334227+00:00"
     }
   ],
   "history_featured": {
@@ -745,12 +745,40 @@
     },
     {
       "source_name": "Yahoo!経済",
+      "impact_domain": "資産形成",
+      "impact_score": 80,
+      "title": "過熱する「NISAブーム」背景は",
+      "summary": "過熱する「NISAブーム」背景は",
+      "link": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
+      "published_at_utc": "2026-12-04T09:27:36+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "赤字のクールジャパン機構 廃止へ",
-      "summary": "赤字のクールジャパン機構 廃止へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604949?source=rss",
-      "published_at_utc": "2026-12-03T09:30:51+00:00",
+      "title": "楽天証券 情報漏れで被害補償検討",
+      "summary": "楽天証券 情報漏れで被害補償検討",
+      "link": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+      "published_at_utc": "2026-12-04T09:52:30+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "ルネサスがシャープ亀山第2買収へ",
+      "summary": "ルネサスがシャープ亀山第2買収へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605048?source=rss",
+      "published_at_utc": "2026-12-04T09:22:50+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -793,34 +821,6 @@
       "summary": "109シネマズ 7日は一部除き休館",
       "link": "https://news.yahoo.co.jp/pickup/6605034?source=rss",
       "published_at_utc": "2026-12-04T07:19:27+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "丸亀製麺12/24ディナー休業 狙い",
-      "summary": "丸亀製麺12/24ディナー休業 狙い",
-      "link": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
-      "published_at_utc": "2026-12-04T04:25:56+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "20代 3人に1人「職場で孤独」調査",
-      "summary": "20代 3人に1人「職場で孤独」調査",
-      "link": "https://news.yahoo.co.jp/pickup/6605011?source=rss",
-      "published_at_utc": "2026-12-04T03:19:20+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
