@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-04T12:04:11.757091+00:00",
+  "updated_at_utc": "2026-12-04T22:30:54.871458+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@mirai_omochabako",
+      "title": "【OBS・わんコメ無料配布あり】配信コメント欄のCSS編集ゼロ！1クリックでプロ仕様にするツール実演 #Shorts",
+      "watch_url": "https://www.youtube.com/shorts/OykbzZ5xYe8",
+      "orientation": "9:16",
+      "duration_sec": 37.7,
+      "published_at_utc": "2026-12-04T16:14:36+00:00"
+    },
     {
       "channel_handle": "@AI_Money_Labc",
       "title": "【速報図解】過熱する「NISAブーム」背景は｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 48.12,
       "published_at_utc": "2026-11-27T21:19:50.647465+00:00"
-    },
-    {
-      "channel_handle": "@マインドハック-v1c",
-      "title": "【行動経済学】なぜ9割の人は「年間10万円損する固定費・契約」を放置するのか？現状維持バイアスの正体 #Shorts #心理学",
-      "watch_url": "https://www.youtube.com/shorts/HaoSBlhk_YE",
-      "orientation": "9:16",
-      "duration_sec": 43.59,
-      "published_at_utc": "2026-11-27T21:18:22.461412+00:00"
     }
   ],
   "history_featured": {
@@ -761,6 +761,20 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
+      "title": "備蓄米の保管 3年に短縮する方針",
+      "summary": "備蓄米の保管 3年に短縮する方針",
+      "link": "https://news.yahoo.co.jp/pickup/6605068?source=rss",
+      "published_at_utc": "2026-12-04T13:29:28+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
       "title": "楽天証券 情報漏れで被害補償検討",
       "summary": "楽天証券 情報漏れで被害補償検討",
       "link": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
@@ -779,20 +793,6 @@
       "summary": "ルネサスがシャープ亀山第2買収へ",
       "link": "https://news.yahoo.co.jp/pickup/6605048?source=rss",
       "published_at_utc": "2026-12-04T09:22:50+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "リニアトンネル掘削完了は25%程度",
-      "summary": "リニアトンネル掘削完了は25%程度",
-      "link": "https://news.yahoo.co.jp/pickup/6604967?source=rss",
-      "published_at_utc": "2026-12-03T13:36:10+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
