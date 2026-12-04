@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-03T22:35:45.318816+00:00",
+  "updated_at_utc": "2026-12-04T03:34:52.242078+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@mirai_omochabako",
+      "title": "【速報図解】台風13号 影響は長時間続く 警戒を 台風15号の動きは?｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/zyhmmN6KbUs",
+      "orientation": "9:16",
+      "duration_sec": 55.02,
+      "published_at_utc": "2026-12-04T03:33:45.382709+00:00"
+    },
     {
       "channel_handle": "@mirai_omochabako",
       "title": "【速報図解】AI玩具 子に贈る前に考えたい点｜暮らし・仕事への3影響 #Shorts #ニュース解説",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 53.9,
       "published_at_utc": "2026-11-27T21:16:52.334227+00:00"
-    },
-    {
-      "channel_handle": "@ロストヒストリー",
-      "title": "【一次古文書で検証】江戸時代の「お金と金融」5つの常識のウソ｜世界最古の先物市場・両替商・鎖国統計【漫画アニメ解説】",
-      "watch_url": "https://www.youtube.com/watch?v=IhYYwvaClwg",
-      "orientation": "16:9",
-      "duration_sec": 495.93,
-      "published_at_utc": "2026-11-27T21:15:29.723858+00:00"
     }
   ],
   "history_featured": {
