@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-04T22:30:54.871458+00:00",
+  "updated_at_utc": "2026-12-05T03:33:18.267920+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@mirai_omochabako",
+      "title": "【OBS無料配布あり】配信必須の4大ウィジェットをHTML1枚で完結！目標ゲージ・カウンター・速報テロップ・BGM表示実演 #Shorts",
+      "watch_url": "https://www.youtube.com/shorts/KDQL5dWcxSc",
+      "orientation": "9:16",
+      "duration_sec": 39.57,
+      "published_at_utc": "2026-12-04T23:46:57+00:00"
+    },
     {
       "channel_handle": "@mirai_omochabako",
       "title": "【OBS・わんコメ無料配布あり】配信コメント欄のCSS編集ゼロ！1クリックでプロ仕様にするツール実演 #Shorts",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 55.02,
       "published_at_utc": "2026-11-27T22:33:01.421621+00:00"
-    },
-    {
-      "channel_handle": "@mirai_omochabako",
-      "title": "【要注意】仕事の領収書や契約書を無料変換サイトに上げていませんか？外部送信0バイトで処理する安全な方法 #Shorts #AI活用",
-      "watch_url": "https://www.youtube.com/shorts/K_3780HW3Pw",
-      "orientation": "9:16",
-      "duration_sec": 48.12,
-      "published_at_utc": "2026-11-27T21:19:50.647465+00:00"
     }
   ],
   "history_featured": {
@@ -745,12 +745,12 @@
     },
     {
       "source_name": "Yahoo!経済",
-      "impact_domain": "資産形成",
-      "impact_score": 80,
-      "title": "過熱する「NISAブーム」背景は",
-      "summary": "過熱する「NISAブーム」背景は",
-      "link": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
-      "published_at_utc": "2026-12-04T09:27:36+00:00",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "ホンダ社長に49歳の四竈氏昇格へ",
+      "summary": "ホンダ社長に49歳の四竈氏昇格へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
+      "published_at_utc": "2026-12-05T03:07:53+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -761,10 +761,38 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "備蓄米の保管 3年に短縮する方針",
-      "summary": "備蓄米の保管 3年に短縮する方針",
-      "link": "https://news.yahoo.co.jp/pickup/6605068?source=rss",
-      "published_at_utc": "2026-12-04T13:29:28+00:00",
+      "title": "建設業界の退職金上乗せへ 厚労省",
+      "summary": "建設業界の退職金上乗せへ 厚労省",
+      "link": "https://news.yahoo.co.jp/pickup/6605081?source=rss",
+      "published_at_utc": "2026-12-04T22:32:01+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "万博建設費 当初比で計464億円増",
+      "summary": "万博建設費 当初比で計464億円増",
+      "link": "https://news.yahoo.co.jp/pickup/6605085?source=rss",
+      "published_at_utc": "2026-12-04T22:56:41+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "NVIDIA 四半期報告書の提出延期",
+      "summary": "NVIDIA 四半期報告書の提出延期",
+      "link": "https://news.yahoo.co.jp/pickup/6605096?source=rss",
+      "published_at_utc": "2026-12-05T00:24:03+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -789,38 +817,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "ルネサスがシャープ亀山第2買収へ",
-      "summary": "ルネサスがシャープ亀山第2買収へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605048?source=rss",
-      "published_at_utc": "2026-12-04T09:22:50+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "神戸で全国初「空室税」可決 解説",
-      "summary": "神戸で全国初「空室税」可決 解説",
-      "link": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
-      "published_at_utc": "2026-12-04T06:53:30+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "109シネマズ 7日は一部除き休館",
-      "summary": "109シネマズ 7日は一部除き休館",
-      "link": "https://news.yahoo.co.jp/pickup/6605034?source=rss",
-      "published_at_utc": "2026-12-04T07:19:27+00:00",
+      "title": "規格外コンクリ 空港施設に使用",
+      "summary": "規格外コンクリ 空港施設に使用",
+      "link": "https://news.yahoo.co.jp/pickup/6605095?source=rss",
+      "published_at_utc": "2026-12-05T00:07:53+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
