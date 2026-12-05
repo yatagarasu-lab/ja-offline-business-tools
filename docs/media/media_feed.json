@@ -1,7 +1,15 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-05T03:33:18.267920+00:00",
+  "updated_at_utc": "2026-12-05T08:33:30.921796+00:00",
   "live_youtube_videos": [
+    {
+      "channel_handle": "@mirai_omochabako",
+      "title": "【速報図解】歌声のAI模倣検出 YouTube新技術｜暮らし・仕事への3影響 #Shorts #ニュース解説",
+      "watch_url": "https://www.youtube.com/shorts/oZ7YOPy8WSY",
+      "orientation": "9:16",
+      "duration_sec": 54.98,
+      "published_at_utc": "2026-12-05T08:32:28+00:00"
+    },
     {
       "channel_handle": "@mirai_omochabako",
       "title": "【OBS無料配布あり】配信必須の4大ウィジェットをHTML1枚で完結！目標ゲージ・カウンター・速報テロップ・BGM表示実演 #Shorts",
@@ -185,14 +193,6 @@
       "orientation": "9:16",
       "duration_sec": 49.0,
       "published_at_utc": "2026-11-27T23:11:14.090317+00:00"
-    },
-    {
-      "channel_handle": "@mirai_omochabako",
-      "title": "【速報図解】ニチレイ サイバー攻撃影響などで売り上げ50億円減少の見通し｜暮らし・仕事への3影響 #Shorts #ニュース解説",
-      "watch_url": "https://www.youtube.com/shorts/0q3AU5Yp2XI",
-      "orientation": "9:16",
-      "duration_sec": 55.02,
-      "published_at_utc": "2026-11-27T22:33:01.421621+00:00"
     }
   ],
   "history_featured": {
@@ -719,6 +719,20 @@
       "source_name": "Yahoo!IT・AI",
       "impact_domain": "AI・テクノロジー",
       "impact_score": 82,
+      "title": "歌声のAI模倣検出 YouTube新技術",
+      "summary": "歌声のAI模倣検出 YouTube新技術",
+      "link": "https://news.yahoo.co.jp/pickup/6605144?source=rss",
+      "published_at_utc": "2026-12-05T08:23:51+00:00",
+      "angles": [
+        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
+        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
+        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
+      ]
+    },
+    {
+      "source_name": "Yahoo!IT・AI",
+      "impact_domain": "AI・テクノロジー",
+      "impact_score": 82,
       "title": "AI玩具 子に贈る前に考えたい点",
       "summary": "AI玩具 子に贈る前に考えたい点",
       "link": "https://news.yahoo.co.jp/pickup/6604960?source=rss",
@@ -775,10 +789,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "万博建設費 当初比で計464億円増",
-      "summary": "万博建設費 当初比で計464億円増",
-      "link": "https://news.yahoo.co.jp/pickup/6605085?source=rss",
-      "published_at_utc": "2026-12-04T22:56:41+00:00",
+      "title": "エヌビディア 内部統制に重大不備",
+      "summary": "エヌビディア 内部統制に重大不備",
+      "link": "https://news.yahoo.co.jp/pickup/6605137?source=rss",
+      "published_at_utc": "2026-12-05T07:59:35+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -789,24 +803,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "NVIDIA 四半期報告書の提出延期",
-      "summary": "NVIDIA 四半期報告書の提出延期",
-      "link": "https://news.yahoo.co.jp/pickup/6605096?source=rss",
-      "published_at_utc": "2026-12-05T00:24:03+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "楽天証券 情報漏れで被害補償検討",
-      "summary": "楽天証券 情報漏れで被害補償検討",
-      "link": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
-      "published_at_utc": "2026-12-04T09:52:30+00:00",
+      "title": "女性トラック運転手 現場の実情は",
+      "summary": "女性トラック運転手 現場の実情は",
+      "link": "https://news.yahoo.co.jp/pickup/6605133?source=rss",
+      "published_at_utc": "2026-12-05T07:38:15+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
