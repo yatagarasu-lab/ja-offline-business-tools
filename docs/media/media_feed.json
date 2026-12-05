@@ -1,6 +1,6 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-05T08:33:30.921796+00:00",
+  "updated_at_utc": "2026-12-05T12:01:14.329316+00:00",
   "live_youtube_videos": [
     {
       "channel_handle": "@mirai_omochabako",
@@ -730,27 +730,13 @@
       ]
     },
     {
-      "source_name": "Yahoo!IT・AI",
+      "source_name": "GoogleトレンドJP",
       "impact_domain": "AI・テクノロジー",
-      "impact_score": 82,
-      "title": "AI玩具 子に贈る前に考えたい点",
-      "summary": "AI玩具 子に贈る前に考えたい点",
-      "link": "https://news.yahoo.co.jp/pickup/6604960?source=rss",
-      "published_at_utc": "2026-12-03T12:00:50+00:00",
-      "angles": [
-        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
-        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
-        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
-      ]
-    },
-    {
-      "source_name": "Yahoo!IT・AI",
-      "impact_domain": "AI・テクノロジー",
-      "impact_score": 82,
-      "title": "馬喰町駅事件 AIの画像がSNS拡散",
-      "summary": "馬喰町駅事件 AIの画像がSNS拡散",
-      "link": "https://news.yahoo.co.jp/pickup/6604955?source=rss",
-      "published_at_utc": "2026-12-03T10:53:10+00:00",
+      "impact_score": 80,
+      "title": "thời tiết ngày mai",
+      "summary": "thời tiết ngày mai",
+      "link": "https://trends.google.com/trending/rss?geo=JP",
+      "published_at_utc": "2026-12-05T11:30:00+00:00",
       "angles": [
         "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
         "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
@@ -765,20 +751,6 @@
       "summary": "ホンダ社長に49歳の四竈氏昇格へ",
       "link": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
       "published_at_utc": "2026-12-05T03:07:53+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "建設業界の退職金上乗せへ 厚労省",
-      "summary": "建設業界の退職金上乗せへ 厚労省",
-      "link": "https://news.yahoo.co.jp/pickup/6605081?source=rss",
-      "published_at_utc": "2026-12-04T22:32:01+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -817,10 +789,38 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
+      "title": "ジャパネット 正社員月給15%上げ",
+      "summary": "ジャパネット 正社員月給15%上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
+      "published_at_utc": "2026-12-05T11:17:16+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
       "title": "規格外コンクリ 空港施設に使用",
       "summary": "規格外コンクリ 空港施設に使用",
       "link": "https://news.yahoo.co.jp/pickup/6605095?source=rss",
       "published_at_utc": "2026-12-05T00:07:53+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "ビットコイン 約3年ぶり安値",
+      "summary": "ビットコイン 約3年ぶり安値",
+      "link": "https://news.yahoo.co.jp/pickup/6605118?source=rss",
+      "published_at_utc": "2026-12-05T05:15:38+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
