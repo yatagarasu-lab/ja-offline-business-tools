@@ -1,6 +1,6 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-06T08:31:04.736774+00:00",
+  "updated_at_utc": "2026-12-06T22:30:45.741670+00:00",
   "live_youtube_videos": [
     {
       "channel_handle": "@mirai_omochabako",
@@ -719,6 +719,20 @@
       "source_name": "Yahoo!IT・AI",
       "impact_domain": "AI・テクノロジー",
       "impact_score": 82,
+      "title": "「人間証明」実用化 AI悪用に対抗",
+      "summary": "「人間証明」実用化 AI悪用に対抗",
+      "link": "https://news.yahoo.co.jp/pickup/6605274?source=rss",
+      "published_at_utc": "2026-12-06T10:35:08+00:00",
+      "angles": [
+        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
+        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
+        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
+      ]
+    },
+    {
+      "source_name": "Yahoo!IT・AI",
+      "impact_domain": "AI・テクノロジー",
+      "impact_score": 82,
       "title": "AI大手2社 ネットの脆弱性に声明",
       "summary": "AI大手2社 ネットの脆弱性に声明",
       "link": "https://news.yahoo.co.jp/pickup/6605210?source=rss",
@@ -807,20 +821,6 @@
       "summary": "居酒屋倒産 過去最多ペースの実情",
       "link": "https://news.yahoo.co.jp/pickup/6605257?source=rss",
       "published_at_utc": "2026-12-06T07:50:54+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
-      "summary": "老舗かまぼこ製造 倒産廃業相次ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
-      "published_at_utc": "2026-12-06T00:23:04+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
