@@ -5,8 +5,15 @@
 月額固定費0円・外部通信0バイト・Python標準ライブラリのみで動作する、個人事業主・EC物販セラー・開発者向けの実務CLIツール集です。
 
 🌐 **今すぐブラウザで無料体験（登録不要・外部送信0バイト / Free Instant Browser Demos）:**
-- 🎬 **【NEW・VTuber/配信者向け】StreamCraft OBS統合配信ボード 無料ライブプレビュー（歌枠セトリ・ルーレット・トーク・タイマー・CSS編集ゼロ）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/obs-demo/
-- 🎯 **【NEW・VTuber/配信者向け】StreamCraft OBS配信ウィジェット4点 無料ライブプレビュー（目標ゲージ・耐久カウンター・速報テロップ・BGM表示）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/obs-widgets-demo/
+- 🧰 **【NEW・全ツール一覧ハブ】ブラウザ即起動・無料オフラインツール全集（スマホ＆PC対応）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/tools
+- 🚨 **【NEW・VTuber/配信者向け】放送事故エマージェンシーBOX 体験デモ（1キーで幕間＋ダミー画面＋6種放送事故SE＋復帰カウント）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/panic-box/
+- 🩻 **【NEW・引越し/新生活】賃貸初期費用・ボッタクリ見積書 X線スキャナー 体験デモ（過剰請求ライン自動X線診断＋管理会社向け交渉メール自動生成）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/chintai-xray/
+- 🔍 **【NEW・物販/リセール】お宝目利きルーペ道場 体験デモ（スマホ対応・フリマ30商品10秒検品＆仕入れ上限逆算トレーニング）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/mekiki-loupe/
+- 🎬 **【VTuber/配信者向け】StreamCraft OBS統合配信ボード 無料ライブプレビュー（歌枠セトリ・ルーレット・トーク・タイマー・CSS編集ゼロ）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/obs-demo/
+- 🎯 **【VTuber/配信者向け】StreamCraft OBS配信ウィジェット4点 無料ライブプレビュー（目標ゲージ・耐久カウンター・速報テロップ・BGM表示）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/obs-widgets-demo/
+- 🔐 **LocalVault AI会話ローカル保存・検索ビューア 無料体験デモ**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/localvault/
+- 📦 **ResaleSpread Pro 30（フリマ・EC 30商品手残り一括逆算）無料体験デモ**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/resale-pro/
+- 📡 **法改正・補助金・セキュリティ速報レーダー（毎日自動更新）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/radar/
 - 🚀 **クリーン公式オフラインWebツール集 (JP / EN・CSP外部通信遮断)**: https://yatagarasu-lab.github.io/ja-offline-business-tools/
 - 📺 **公式メディア＆学びのハブ（一次史料歴史アニメ・毎日自動更新の速報図解）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/media/
 - 💴 **営業電話ゼロ・無料3大キャッシュ試算（相続・法人化インボイス70%・店舗MEO）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/asp-sim/
@@ -70,8 +77,14 @@ python3 invoice_2026_check.py --verify-t-number T1234567890123
 ## BOOTH Official Store（1クリックZIP即時ダウンロード・クレカ / PayPay / コンビニ決済対応）
 
 検証済みの全OS完結HTML本体・Python本体＋導入マニュアル一式をZIP形式でそのまま即時ダウンロードいただけます。
+🏪 **公式ショップ全商品一覧**: https://yatagarasueye.booth.pm/
 
-- **🎬 【NEW・¥0 無料お試し版・OBS/HTML】StreamCraft OBS統合配信ボード（歌枠セトリ＆YouTubeタイムスタンプ自動生成＋待機タイマー・Win/Mac・CSS編集ゼロ）**: https://yatagarasueye.booth.pm/items/9264956
+- **🚨 【NEW・¥500・VTuber/配信者向け・OBS/HTML】放送事故エマージェンシーBOX（1キー非常退避＋6種SE＋復帰カウントダウン＋全6テーマ・収益化配信OK）**: https://yatagarasueye.booth.pm/items/9319121
+- **🩻 【NEW・¥500・引越し/賃貸・全OS単体HTML】賃貸初期費用・ボッタクリ見積書 X線スキャナー（30秒X線診断＋値下げ交渉メール自動生成・外部送信0バイト）**: https://yatagarasueye.booth.pm/items/9319123
+- **🔍 【NEW・¥980・物販/リセール・全OS単体HTML】お宝鑑定ルーペ道場（30商品10秒検品＋タイトル地雷ワード検知＋利益逆算トレーニング）**: https://yatagarasueye.booth.pm/items/9319127
+- **🔐 【¥1,480・Chrome拡張＆ローカルHTML】LocalVault AI会話オフライン保存＆全文検索キット（ChatGPT / Claude / Gemini対応・外部送信0バイト）**: https://yatagarasueye.booth.pm/items/9316567
+- **📦 【¥980・全OS単体HTML】ResaleSpread Pro 30（フリマ・EC 30商品一括検品＆手残り逆算シート）**: https://yatagarasueye.booth.pm/items/9316572
+- **🎬 【¥0 無料お試し版・OBS/HTML】StreamCraft OBS統合配信ボード（歌枠セトリ＆YouTubeタイムスタンプ自動生成＋待機タイマー・Win/Mac・CSS編集ゼロ）**: https://yatagarasueye.booth.pm/items/9264956
 - **🚀 【NEW・¥500 PRO全機能版・収益化配信OK】StreamCraft OBS統合配信ボード（セトリ＋紙吹雪ルーレット＋トーク＋タイマー＋全6テーマ＆推し色自由・OBS 2画面同期）**: https://yatagarasueye.booth.pm/items/9264953
 - **🎯 【NEW・¥0 無料お試し版・OBS/HTML】StreamCraft OBS配信ウィジェット（目標プログレスゲージ＆耐久ライブカウンター・Win/Mac・背景透過）**: https://yatagarasueye.booth.pm/items/9265963
 - **🔥 【NEW・¥500 PRO全機能版・収益化配信OK】StreamCraft OBS配信ウィジェット4点ボード（目標ゲージ＋耐久カウンター＋速報テロップ＋BGM曲名表示＋6テーマ）**: https://yatagarasueye.booth.pm/items/9265960
