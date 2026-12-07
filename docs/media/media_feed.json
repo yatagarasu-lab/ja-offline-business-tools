@@ -1,6 +1,6 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-07T08:30:57.989810+00:00",
+  "updated_at_utc": "2026-12-07T22:30:51.842275+00:00",
   "live_youtube_videos": [
     {
       "channel_handle": "@mirai_omochabako",
@@ -773,6 +773,34 @@
     },
     {
       "source_name": "Yahoo!経済",
+      "impact_domain": "経済・金融",
+      "impact_score": 80,
+      "title": "焼き肉など 円安で「国産シフト」",
+      "summary": "焼き肉など 円安で「国産シフト」",
+      "link": "https://news.yahoo.co.jp/pickup/6605401?source=rss",
+      "published_at_utc": "2026-12-07T11:12:22+00:00",
+      "angles": [
+        "① 家計の固定費への直撃：値上げ・金利・制度変更は年間数万円単位の手残り差を生む",
+        "② 放置損を防ぐチェック：控除・補助・契約プランの見直し期限を早めに確認するのが鉄則",
+        "③ 企業・働き方への影響：物価と金利の動きは賃上げ・採用・副業単価にも波及する"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "テスラとSpaceX合併協議打ち切り",
+      "summary": "テスラとSpaceX合併協議打ち切り",
+      "link": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
+      "published_at_utc": "2026-12-07T12:27:50+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
       "title": "米株の23時間取引開始 活性化狙い",
@@ -789,38 +817,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "新宿レディースクリニック会 破産",
-      "summary": "新宿レディースクリニック会 破産",
-      "link": "https://news.yahoo.co.jp/pickup/6605363?source=rss",
-      "published_at_utc": "2026-12-07T06:32:17+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "私鉄駅員への暴力減 対策効果か",
-      "summary": "私鉄駅員への暴力減 対策効果か",
-      "link": "https://news.yahoo.co.jp/pickup/6605336?source=rss",
-      "published_at_utc": "2026-12-07T02:02:42+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "玩具市場が好調 キダルト需要とは",
-      "summary": "玩具市場が好調 キダルト需要とは",
-      "link": "https://news.yahoo.co.jp/pickup/6605374?source=rss",
-      "published_at_utc": "2026-12-07T08:06:46+00:00",
+      "title": "万博バスを販売のEVMJ社 破産へ",
+      "summary": "万博バスを販売のEVMJ社 破産へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
+      "published_at_utc": "2026-12-07T14:21:36+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
