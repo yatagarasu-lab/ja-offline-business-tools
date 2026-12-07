@@ -1,6 +1,6 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-06T22:30:45.741670+00:00",
+  "updated_at_utc": "2026-12-07T08:30:57.989810+00:00",
   "live_youtube_videos": [
     {
       "channel_handle": "@mirai_omochabako",
@@ -719,6 +719,20 @@
       "source_name": "Yahoo!IT・AI",
       "impact_domain": "AI・テクノロジー",
       "impact_score": 82,
+      "title": "またAIか 読書感想文に教師ため息",
+      "summary": "またAIか 読書感想文に教師ため息",
+      "link": "https://news.yahoo.co.jp/pickup/6605353?source=rss",
+      "published_at_utc": "2026-12-07T05:03:19+00:00",
+      "angles": [
+        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
+        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
+        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
+      ]
+    },
+    {
+      "source_name": "Yahoo!IT・AI",
+      "impact_domain": "AI・テクノロジー",
+      "impact_score": 82,
       "title": "「人間証明」実用化 AI悪用に対抗",
       "summary": "「人間証明」実用化 AI悪用に対抗",
       "link": "https://news.yahoo.co.jp/pickup/6605274?source=rss",
@@ -758,41 +772,13 @@
       ]
     },
     {
-      "source_name": "Yahoo!IT・AI",
-      "impact_domain": "AI・テクノロジー",
-      "impact_score": 82,
-      "title": "歌声のAI模倣検出 YouTube新技術",
-      "summary": "歌声のAI模倣検出 YouTube新技術",
-      "link": "https://news.yahoo.co.jp/pickup/6605144?source=rss",
-      "published_at_utc": "2026-12-05T08:23:51+00:00",
-      "angles": [
-        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
-        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
-        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
-      ]
-    },
-    {
       "source_name": "Yahoo!経済",
-      "impact_domain": "経済・金融",
-      "impact_score": 80,
-      "title": "日銀 1.5%程度に今月利上げへ",
-      "summary": "日銀 1.5%程度に今月利上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
-      "published_at_utc": "2026-12-06T07:08:57+00:00",
-      "angles": [
-        "① 家計の固定費への直撃：値上げ・金利・制度変更は年間数万円単位の手残り差を生む",
-        "② 放置損を防ぐチェック：控除・補助・契約プランの見直し期限を早めに確認するのが鉄則",
-        "③ 企業・働き方への影響：物価と金利の動きは賃上げ・採用・副業単価にも波及する"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "資産形成",
-      "impact_score": 80,
-      "title": "若年層でNISA取り崩す動き なぜ",
-      "summary": "若年層でNISA取り崩す動き なぜ",
-      "link": "https://news.yahoo.co.jp/pickup/6605234?source=rss",
-      "published_at_utc": "2026-12-06T04:41:07+00:00",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "米株の23時間取引開始 活性化狙い",
+      "summary": "米株の23時間取引開始 活性化狙い",
+      "link": "https://news.yahoo.co.jp/pickup/6605351?source=rss",
+      "published_at_utc": "2026-12-07T04:46:33+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -803,10 +789,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "米国株 1日23時間取引を開始へ",
-      "summary": "米国株 1日23時間取引を開始へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
-      "published_at_utc": "2026-12-06T06:18:48+00:00",
+      "title": "新宿レディースクリニック会 破産",
+      "summary": "新宿レディースクリニック会 破産",
+      "link": "https://news.yahoo.co.jp/pickup/6605363?source=rss",
+      "published_at_utc": "2026-12-07T06:32:17+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -817,10 +803,24 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "居酒屋倒産 過去最多ペースの実情",
-      "summary": "居酒屋倒産 過去最多ペースの実情",
-      "link": "https://news.yahoo.co.jp/pickup/6605257?source=rss",
-      "published_at_utc": "2026-12-06T07:50:54+00:00",
+      "title": "私鉄駅員への暴力減 対策効果か",
+      "summary": "私鉄駅員への暴力減 対策効果か",
+      "link": "https://news.yahoo.co.jp/pickup/6605336?source=rss",
+      "published_at_utc": "2026-12-07T02:02:42+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "玩具市場が好調 キダルト需要とは",
+      "summary": "玩具市場が好調 キダルト需要とは",
+      "link": "https://news.yahoo.co.jp/pickup/6605374?source=rss",
+      "published_at_utc": "2026-12-07T08:06:46+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
