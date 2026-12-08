@@ -1,6 +1,6 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-07T22:30:51.842275+00:00",
+  "updated_at_utc": "2026-12-08T08:30:50.433618+00:00",
   "live_youtube_videos": [
     {
       "channel_handle": "@mirai_omochabako",
@@ -730,48 +730,6 @@
       ]
     },
     {
-      "source_name": "Yahoo!IT・AI",
-      "impact_domain": "AI・テクノロジー",
-      "impact_score": 82,
-      "title": "「人間証明」実用化 AI悪用に対抗",
-      "summary": "「人間証明」実用化 AI悪用に対抗",
-      "link": "https://news.yahoo.co.jp/pickup/6605274?source=rss",
-      "published_at_utc": "2026-12-06T10:35:08+00:00",
-      "angles": [
-        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
-        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
-        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
-      ]
-    },
-    {
-      "source_name": "Yahoo!IT・AI",
-      "impact_domain": "AI・テクノロジー",
-      "impact_score": 82,
-      "title": "AI大手2社 ネットの脆弱性に声明",
-      "summary": "AI大手2社 ネットの脆弱性に声明",
-      "link": "https://news.yahoo.co.jp/pickup/6605210?source=rss",
-      "published_at_utc": "2026-12-06T01:03:24+00:00",
-      "angles": [
-        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
-        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
-        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
-      ]
-    },
-    {
-      "source_name": "Yahoo!IT・AI",
-      "impact_domain": "AI・テクノロジー",
-      "impact_score": 82,
-      "title": "建設や医療にAI重点導入 政府案",
-      "summary": "建設や医療にAI重点導入 政府案",
-      "link": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
-      "published_at_utc": "2026-12-06T00:17:04+00:00",
-      "angles": [
-        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
-        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
-        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
-      ]
-    },
-    {
       "source_name": "Yahoo!経済",
       "impact_domain": "経済・金融",
       "impact_score": 80,
@@ -789,38 +747,80 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
+      "title": "オルツ粉飾事件 前社長に実刑判決",
+      "summary": "オルツ粉飾事件 前社長に実刑判決",
+      "link": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
+      "published_at_utc": "2026-12-08T03:10:20+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "10月の実質賃金 10カ月連続プラス",
+      "summary": "10月の実質賃金 10カ月連続プラス",
+      "link": "https://news.yahoo.co.jp/pickup/6605443?source=rss",
+      "published_at_utc": "2026-12-08T00:28:31+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "物価高倒産 初の年間1000件突破",
+      "summary": "物価高倒産 初の年間1000件突破",
+      "link": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
+      "published_at_utc": "2026-12-08T04:51:49+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "パルクローゼット 約960万件流出",
+      "summary": "パルクローゼット 約960万件流出",
+      "link": "https://news.yahoo.co.jp/pickup/6605476?source=rss",
+      "published_at_utc": "2026-12-08T05:14:38+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "個人向け社債発行額 初3兆円超え",
+      "summary": "個人向け社債発行額 初3兆円超え",
+      "link": "https://news.yahoo.co.jp/pickup/6605447?source=rss",
+      "published_at_utc": "2026-12-08T01:11:28+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
       "title": "テスラとSpaceX合併協議打ち切り",
       "summary": "テスラとSpaceX合併協議打ち切り",
       "link": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
       "published_at_utc": "2026-12-07T12:27:50+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "米株の23時間取引開始 活性化狙い",
-      "summary": "米株の23時間取引開始 活性化狙い",
-      "link": "https://news.yahoo.co.jp/pickup/6605351?source=rss",
-      "published_at_utc": "2026-12-07T04:46:33+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "万博バスを販売のEVMJ社 破産へ",
-      "summary": "万博バスを販売のEVMJ社 破産へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
-      "published_at_utc": "2026-12-07T14:21:36+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
