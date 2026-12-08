@@ -1,6 +1,6 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-08T08:30:50.433618+00:00",
+  "updated_at_utc": "2026-12-08T22:30:31.677485+00:00",
   "live_youtube_videos": [
     {
       "channel_handle": "@mirai_omochabako",
@@ -716,41 +716,13 @@
   ],
   "trends_live": [
     {
-      "source_name": "Yahoo!IT・AI",
-      "impact_domain": "AI・テクノロジー",
-      "impact_score": 82,
-      "title": "またAIか 読書感想文に教師ため息",
-      "summary": "またAIか 読書感想文に教師ため息",
-      "link": "https://news.yahoo.co.jp/pickup/6605353?source=rss",
-      "published_at_utc": "2026-12-07T05:03:19+00:00",
-      "angles": [
-        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
-        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
-        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "経済・金融",
-      "impact_score": 80,
-      "title": "焼き肉など 円安で「国産シフト」",
-      "summary": "焼き肉など 円安で「国産シフト」",
-      "link": "https://news.yahoo.co.jp/pickup/6605401?source=rss",
-      "published_at_utc": "2026-12-07T11:12:22+00:00",
-      "angles": [
-        "① 家計の固定費への直撃：値上げ・金利・制度変更は年間数万円単位の手残り差を生む",
-        "② 放置損を防ぐチェック：控除・補助・契約プランの見直し期限を早めに確認するのが鉄則",
-        "③ 企業・働き方への影響：物価と金利の動きは賃上げ・採用・副業単価にも波及する"
-      ]
-    },
-    {
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "オルツ粉飾事件 前社長に実刑判決",
-      "summary": "オルツ粉飾事件 前社長に実刑判決",
-      "link": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
-      "published_at_utc": "2026-12-08T03:10:20+00:00",
+      "title": "馬喰町駅ドア設置「前倒し」JR東",
+      "summary": "馬喰町駅ドア設置「前倒し」JR東",
+      "link": "https://news.yahoo.co.jp/pickup/6605496?source=rss",
+      "published_at_utc": "2026-12-08T08:59:33+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -761,10 +733,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "10月の実質賃金 10カ月連続プラス",
-      "summary": "10月の実質賃金 10カ月連続プラス",
-      "link": "https://news.yahoo.co.jp/pickup/6605443?source=rss",
-      "published_at_utc": "2026-12-08T00:28:31+00:00",
+      "title": "オルツ粉飾事件 前社長に実刑判決",
+      "summary": "オルツ粉飾事件 前社長に実刑判決",
+      "link": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
+      "published_at_utc": "2026-12-08T03:10:20+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -803,10 +775,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "個人向け社債発行額 初3兆円超え",
-      "summary": "個人向け社債発行額 初3兆円超え",
-      "link": "https://news.yahoo.co.jp/pickup/6605447?source=rss",
-      "published_at_utc": "2026-12-08T01:11:28+00:00",
+      "title": "共同通信記者が記事盗用やねつ造",
+      "summary": "共同通信記者が記事盗用やねつ造",
+      "link": "https://news.yahoo.co.jp/pickup/6605511?source=rss",
+      "published_at_utc": "2026-12-08T12:16:34+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -817,10 +789,38 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "テスラとSpaceX合併協議打ち切り",
-      "summary": "テスラとSpaceX合併協議打ち切り",
-      "link": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
-      "published_at_utc": "2026-12-07T12:27:50+00:00",
+      "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
+      "summary": "しゃぶ葉 カニ食べ放題を巡り謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
+      "published_at_utc": "2026-12-08T14:03:21+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "はなまるうどん関東1号店 閉店へ",
+      "summary": "はなまるうどん関東1号店 閉店へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605500?source=rss",
+      "published_at_utc": "2026-12-08T09:51:17+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "ドンキがコラボ募集 飲食店の利点",
+      "summary": "ドンキがコラボ募集 飲食店の利点",
+      "link": "https://news.yahoo.co.jp/pickup/6605495?source=rss",
+      "published_at_utc": "2026-12-08T09:05:51+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
