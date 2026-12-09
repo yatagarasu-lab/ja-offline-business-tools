@@ -1,6 +1,6 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-08T22:30:31.677485+00:00",
+  "updated_at_utc": "2026-12-09T08:31:22.470387+00:00",
   "live_youtube_videos": [
     {
       "channel_handle": "@mirai_omochabako",
@@ -716,13 +716,41 @@
   ],
   "trends_live": [
     {
+      "source_name": "Yahoo!IT・AI",
+      "impact_domain": "AI・テクノロジー",
+      "impact_score": 99,
+      "title": "Google 画像生成AIの新モデル発表",
+      "summary": "Google 画像生成AIの新モデル発表",
+      "link": "https://news.yahoo.co.jp/pickup/6605564?source=rss",
+      "published_at_utc": "2026-12-09T02:52:18+00:00",
+      "angles": [
+        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
+        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
+        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "IT・プライバシー",
+      "impact_score": 76,
+      "title": "浜岡原発データ不正「最も深刻」",
+      "summary": "浜岡原発データ不正「最も深刻」",
+      "link": "https://news.yahoo.co.jp/pickup/6605570?source=rss",
+      "published_at_utc": "2026-12-09T03:06:28+00:00",
+      "angles": [
+        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
+        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
+        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
+      ]
+    },
+    {
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "馬喰町駅ドア設置「前倒し」JR東",
-      "summary": "馬喰町駅ドア設置「前倒し」JR東",
-      "link": "https://news.yahoo.co.jp/pickup/6605496?source=rss",
-      "published_at_utc": "2026-12-08T08:59:33+00:00",
+      "title": "羽田などシステム障害 80便超欠航",
+      "summary": "羽田などシステム障害 80便超欠航",
+      "link": "https://news.yahoo.co.jp/pickup/6605601?source=rss",
+      "published_at_utc": "2026-12-09T07:24:33+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -733,10 +761,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "オルツ粉飾事件 前社長に実刑判決",
-      "summary": "オルツ粉飾事件 前社長に実刑判決",
-      "link": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
-      "published_at_utc": "2026-12-08T03:10:20+00:00",
+      "title": "南東北のTBS系列3社 経営統合へ",
+      "summary": "南東北のTBS系列3社 経営統合へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605598?source=rss",
+      "published_at_utc": "2026-12-09T07:06:24+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -747,38 +775,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "物価高倒産 初の年間1000件突破",
-      "summary": "物価高倒産 初の年間1000件突破",
-      "link": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
-      "published_at_utc": "2026-12-08T04:51:49+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "パルクローゼット 約960万件流出",
-      "summary": "パルクローゼット 約960万件流出",
-      "link": "https://news.yahoo.co.jp/pickup/6605476?source=rss",
-      "published_at_utc": "2026-12-08T05:14:38+00:00",
-      "angles": [
-        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
-        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
-        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
-      ]
-    },
-    {
-      "source_name": "Yahoo!経済",
-      "impact_domain": "社会・暮らし",
-      "impact_score": 62,
-      "title": "共同通信記者が記事盗用やねつ造",
-      "summary": "共同通信記者が記事盗用やねつ造",
-      "link": "https://news.yahoo.co.jp/pickup/6605511?source=rss",
-      "published_at_utc": "2026-12-08T12:16:34+00:00",
+      "title": "三井住友信託銀 5年ルール廃止へ",
+      "summary": "三井住友信託銀 5年ルール廃止へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
+      "published_at_utc": "2026-12-09T04:57:50+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -803,10 +803,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "はなまるうどん関東1号店 閉店へ",
-      "summary": "はなまるうどん関東1号店 閉店へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605500?source=rss",
-      "published_at_utc": "2026-12-08T09:51:17+00:00",
+      "title": "江東区に巨大DC計画 住民ら不安",
+      "summary": "江東区に巨大DC計画 住民ら不安",
+      "link": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
+      "published_at_utc": "2026-12-09T01:40:19+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -817,10 +817,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "ドンキがコラボ募集 飲食店の利点",
-      "summary": "ドンキがコラボ募集 飲食店の利点",
-      "link": "https://news.yahoo.co.jp/pickup/6605495?source=rss",
-      "published_at_utc": "2026-12-08T09:05:51+00:00",
+      "title": "NHK 訪問の中止も含め効率性検証",
+      "summary": "NHK 訪問の中止も含め効率性検証",
+      "link": "https://news.yahoo.co.jp/pickup/6605574?source=rss",
+      "published_at_utc": "2026-12-09T03:15:11+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
