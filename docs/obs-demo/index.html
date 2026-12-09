@@ -422,7 +422,7 @@
       <strong>🔒 フル機能版（¥500・買い切り・商用/収益化配信OK）で全解放！</strong><br>
       ・パステル/和風/レトロ/カフェ/ガラスの全6テーマ＆推しカラー自由設定<br>
       ・視聴者お題ルーレット（紙吹雪＆効果音＆除外モード）＋トークテーマ＋目標ゲージ<br>
-      ▶ <a id="proLink" href="https://yatagarasueye.booth.pm/items/9264953" target="_blank" rel="noopener noreferrer">BOOTHでフル機能版（¥500）を見る</a> ｜ <a href="https://yatagarasueye.booth.pm/items/9264956" target="_blank" rel="noopener noreferrer">無料ZIPをDL（¥0）</a>
+      ▶ <a id="proLink" href="https://yatagarasueye.booth.pm/" target="_blank" rel="noopener noreferrer">BOOTHでフル機能版（¥500）を見る</a> ｜ <a href="https://yatagarasueye.booth.pm/" target="_blank" rel="noopener noreferrer">無料ZIPをDL（¥0）</a>
     </div>
   </aside>
 </div>
@@ -432,7 +432,7 @@
 (() => {
   const IS_PRO = false;
   const MODE = "unified";
-  const BOOTH_PRO_URL = "https://yatagarasueye.booth.pm/items/9264953";
+  const BOOTH_PRO_URL = "https://yatagarasueye.booth.pm/";
   const CHANNEL_NAME = "streamcraft_obs_v1";
   const STORE_KEY = "streamcraft_obs_state_v1";
   const bc = ("BroadcastChannel" in window) ? new BroadcastChannel(CHANNEL_NAME) : null;
@@ -787,11 +787,53 @@
   const btnResetStart = document.getElementById("btnResetStreamStart");
   if (btnResetStart) btnResetStart.addEventListener("click", () => { state.streamStartMs = Date.now(); saveAndSync(); });
   const btnCopyTs = document.getElementById("btnCopyTs");
-  if (btnCopyTs) btnCopyTs.addEventListener("click", () => {
+  if (btnCopyTs) btnCopyTs.addEventListener("click", async () => {
     const txt = "🎵 セットリスト\n" + state.songs.map(s => s.ts + " " + s.title).join("\n");
-    if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
-    btnCopyTs.textContent = "✅ コピー完了！";
-    setTimeout(() => btnCopyTs.textContent = "📋 YouTubeタイムスタンプコピー", 1800);
+    let copied = false;
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      try {
+        await navigator.clipboard.writeText(txt);
+        copied = true;
+      } catch (_err) {
+        copied = false;
+      }
+    }
+    if (!copied) {
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = txt;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        copied = Boolean(document.execCommand && document.execCommand("copy"));
+        ta.remove();
+      } catch (_err2) {
+        copied = false;
+      }
+    }
+    let fb = document.getElementById("tsCopyFallback");
+    if (copied) {
+      if (fb) fb.hidden = true;
+      btnCopyTs.textContent = "✅ コピー完了！";
+      setTimeout(() => btnCopyTs.textContent = "📋 YouTubeタイムスタンプコピー", 1800);
+    } else {
+      if (!fb) {
+        fb = document.createElement("textarea");
+        fb.id = "tsCopyFallback";
+        fb.readOnly = true;
+        fb.rows = 5;
+        fb.style.cssText = "width:100%;margin-top:8px;padding:8px;border-radius:8px;background:#0f172a;color:#f8fafc;border:1px solid #f59e0b;font-size:12px;";
+        btnCopyTs.parentElement?.insertAdjacentElement("afterend", fb);
+      }
+      fb.hidden = false;
+      fb.value = txt;
+      fb.focus();
+      fb.select();
+      btnCopyTs.textContent = "⚠️ 自動コピー失敗（下の枠から手動コピー）";
+      setTimeout(() => btnCopyTs.textContent = "📋 YouTubeタイムスタンプコピー", 3200);
+    }
   });
 
   // Timer & Goal controls

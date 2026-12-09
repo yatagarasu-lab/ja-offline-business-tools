@@ -329,7 +329,7 @@
       <strong>🔒 PRO フル機能版（¥500・買い切り・商用/収益化配信OK）で全解放！</strong><br>
       ・流れる速報テロップ＋イコライザー付BGM曲名表示＋達成紙吹雪エフェクト<br>
       ・パステル/和風/レトロ/カフェ/ガラスの全6テーマ＆推しカラーRGB自由設定<br>
-      ▶ <a id="proLink" href="https://yatagarasueye.booth.pm/items/9265960" target="_blank" rel="noopener noreferrer">BOOTHでPROフル機能版（¥500）を見る</a> ｜ <a href="https://yatagarasueye.booth.pm/items/9265963" target="_blank" rel="noopener noreferrer">無料ZIPをDL（¥0）</a>
+      ▶ <a id="proLink" href="https://yatagarasueye.booth.pm/" target="_blank" rel="noopener noreferrer">BOOTHでPROフル機能版（¥500）を見る</a> ｜ <a href="https://yatagarasueye.booth.pm/" target="_blank" rel="noopener noreferrer">無料ZIPをDL（¥0）</a>
     </div>
   </aside>
 </div>
@@ -339,7 +339,7 @@
 (() => {
   const IS_PRO = false;
   const MODE = "unified";
-  const BOOTH_PRO_URL = "https://yatagarasueye.booth.pm/items/9265960";
+  const BOOTH_PRO_URL = "https://yatagarasueye.booth.pm/";
   const CHANNEL_NAME = "streamcraft_obs_widgets_v1";
   const STORE_KEY = "streamcraft_obs_widgets_state_v1";
   const bc = ("BroadcastChannel" in window) ? new BroadcastChannel(CHANNEL_NAME) : null;
@@ -365,16 +365,27 @@
   };
 
   function loadState() {
+    const params = new URLSearchParams(location.search);
+    let base = JSON.parse(JSON.stringify(defaultState));
     try {
       const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
       if (saved && typeof saved === "object") {
-        const merged = Object.assign({}, defaultState, saved);
-        if (!IS_PRO && merged.mod !== "goal" && merged.mod !== "counter") merged.mod = "goal";
-        if (!IS_PRO) merged.theme = "neon";
-        return merged;
+        base = Object.assign(base, saved);
       }
     } catch (_e) {}
-    return JSON.parse(JSON.stringify(defaultState));
+    // OBS再表示・ソース再起動時にもURLクエリ／ハッシュから復帰できるようにする
+    try {
+      if (location.hash && location.hash.startsWith("#state=")) {
+        const decoded = JSON.parse(decodeURIComponent(location.hash.slice(7)));
+        if (decoded && typeof decoded === "object") base = Object.assign(base, decoded);
+      }
+      if (params.get("mod")) base.mod = params.get("mod");
+      if (params.get("goalCur") !== null && Number.isFinite(Number(params.get("goalCur")))) base.goalCur = Number(params.get("goalCur"));
+      if (params.get("cntVal") !== null && Number.isFinite(Number(params.get("cntVal")))) base.cntVal = Number(params.get("cntVal"));
+    } catch (_e2) {}
+    if (!IS_PRO && base.mod !== "goal" && base.mod !== "counter") base.mod = "goal";
+    if (!IS_PRO) base.theme = "neon";
+    return base;
   }
   let state = loadState();
   function saveAndSync() {
@@ -382,14 +393,27 @@
     if (bc) { try { bc.postMessage(state); } catch (_e) {} }
     renderAll();
   }
+  function refreshFromStorage() {
+    state = loadState();
+    renderAll();
+  }
   if (bc) {
     bc.onmessage = (ev) => {
       if (ev.data && typeof ev.data === "object") {
         state = Object.assign({}, defaultState, ev.data);
+        try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (_e) {}
         renderAll();
       }
     };
   }
+  window.addEventListener("storage", (ev) => {
+    if (ev.key === STORE_KEY && ev.newValue) refreshFromStorage();
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) refreshFromStorage();
+  });
+  window.addEventListener("pageshow", () => refreshFromStorage());
+  window.addEventListener("focus", () => refreshFromStorage());
   const params = new URLSearchParams(location.search);
   if (params.get("obs") === "1" || MODE === "overlay") {
     document.body.classList.remove("studio-bg");
