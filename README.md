@@ -6,6 +6,8 @@
 
 🌐 **今すぐブラウザで無料体験（登録不要・外部送信0バイト / Free Instant Browser Demos）:**
 - 🧰 **【NEW・全ツール一覧ハブ】ブラウザ即起動・無料オフラインツール全集（スマホ＆PC対応）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/tools
+- 🛡 **【NEW・2026年10月法改正義務化】KasuharaShield 2026（自社名入りA4店頭掲示PNG/PDF・厚労省4措置進捗・電話/対面断り台本・客観証拠CSV）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/kasuhara-2026/
+- 🔬 **【NEW・2026年12月AI監査】ProofLens 2026（PNG caBX / JPEG APP11 / MP4 C2PA uuid 実バイナリ解析 ＆ mcp.json/CLAUDE.md 静的セキュリティ監査）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/prooflens/
 - 🚨 **【NEW・VTuber/配信者向け】放送事故エマージェンシーBOX 体験デモ（1キーで幕間＋ダミー画面＋6種放送事故SE＋復帰カウント）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/panic-box/
 - 🩻 **【NEW・引越し/新生活】賃貸初期費用・ボッタクリ見積書 X線スキャナー 体験デモ（過剰請求ライン自動X線診断＋管理会社向け交渉メール自動生成）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/chintai-xray/
 - 🔍 **【NEW・物販/リセール】お宝目利きルーペ道場 体験デモ（スマホ対応・フリマ30商品10秒検品＆仕入れ上限逆算トレーニング）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/mekiki-loupe/
