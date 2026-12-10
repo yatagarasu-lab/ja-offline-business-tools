@@ -6,6 +6,7 @@
 
 🌐 **今すぐブラウザで無料体験（登録不要・外部送信0バイト / Free Instant Browser Demos）:**
 - 🧰 **【NEW・全ツール一覧ハブ】ブラウザ即起動・無料オフラインツール全集（スマホ＆PC対応）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/tools
+- 🤖 **【NEW・世界初e-Gov法令v2＋補助金MCP＆2027年労務】Japan Gov & e-Gov Law MCP / JP-HR 2027 実務ワークベンチ（無料試算＆オフラインPro版）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/jp-api （[MCP GitHub](https://github.com/yatagarasu-lab/streamcraft-jp-gov-mcp)）
 - 🛡 **【NEW・2026年10月法改正義務化】KasuharaShield 2026（自社名入りA4店頭掲示PNG/PDF・厚労省4措置進捗・電話/対面断り台本・客観証拠CSV）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/kasuhara-2026/
 - 🔬 **【NEW・2026年12月AI監査】ProofLens 2026（PNG caBX / JPEG APP11 / MP4 C2PA uuid 実バイナリ解析 ＆ mcp.json/CLAUDE.md 静的セキュリティ監査）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/prooflens/
 - 🚨 **【NEW・VTuber/配信者向け】放送事故エマージェンシーBOX 体験デモ（1キーで幕間＋ダミー画面＋6種放送事故SE＋復帰カウント）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/panic-box/
@@ -20,7 +21,7 @@
 - 📺 **公式メディア＆学びのハブ（一次史料歴史アニメ・毎日自動更新の速報図解）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/media/
 - 💴 **営業電話ゼロ・無料3大キャッシュ試算（相続・法人化インボイス70%・店舗MEO）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/asp-sim/
 - 🛡️ **くらしと資産の安心シート（不動産30年・相続台帳チェッカー）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/shisan/
-- 🏢 **Yatagarasu Works（法人・店舗向け業務自動化＆保守ポートフォリオ）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/b2b/
+- 🏢 **StreamCraft Works（法人・店舗向け業務自動化＆保守ポートフォリオ）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/b2b/
 - 🎬 **YouTube公式チャンネル**: [史料アーカイブ劇場 (@shiryo_archive_jp)](https://www.youtube.com/@shiryo_archive_jp) ／ [暮らしと経済の速報図解ラボ (@kurashi_trend_lab)](https://www.youtube.com/@kurashi_trend_lab)
 - 🍎 **Apple Silicon Mac ローカルAI動作診断＆月額API削減シミュレーター**: https://yatagarasu-lab.github.io/ja-offline-business-tools/#panel-macai
 - 🛡️ **ChatGPT入力前の個人情報(PII) 1秒ローカル仮名化＆復元ツール**: https://yatagarasu-lab.github.io/ja-offline-business-tools/#panel-pii
