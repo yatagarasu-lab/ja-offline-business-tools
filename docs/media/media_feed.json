@@ -1,6 +1,6 @@
 {
   "schema": "media-portal-feed/v2",
-  "updated_at_utc": "2026-12-09T22:30:56.469404+00:00",
+  "updated_at_utc": "2026-12-10T08:31:38.159346+00:00",
   "live_youtube_videos": [
     {
       "channel_handle": "@mirai_omochabako",
@@ -730,34 +730,6 @@
       ]
     },
     {
-      "source_name": "GoogleトレンドJP",
-      "impact_domain": "AI・テクノロジー",
-      "impact_score": 96,
-      "title": "“物理的危害”可能性も…フィジカルAIをサイバー攻撃から守るシステム公開",
-      "summary": "“物理的危害”可能性も…フィジカルAIをサイバー攻撃から守るシステム公開",
-      "link": "https://tver.jp/episodes/epkrmmay0a",
-      "published_at_utc": "2026-12-09T22:10:00+00:00",
-      "angles": [
-        "① 仕事・日常ツールへの波及：AIの安全審査や利用ルール強化で業務フローの見直しが必要に",
-        "② 個人情報・セキュリティ防衛：便利な無料AIや連携サービスほど権限設定と情報入力ルールを確認",
-        "③ 今後の注目点：規制や一時停止は「安全設計できるサービス」への需要シフトを意味する"
-      ]
-    },
-    {
-      "source_name": "GoogleトレンドJP",
-      "impact_domain": "経済・金融",
-      "impact_score": 76,
-      "title": "（まとめ）半導体関連を中心に売りが出た日経平均は657円安の59,354円で反落 明日はブロードコム決算に注目",
-      "summary": "（まとめ）半導体関連を中心に売りが出た日経平均は657円安の59,354円で反落 明日はブロードコム決算に注目",
-      "link": "https://media.monex.co.jp/articles/-/30675",
-      "published_at_utc": "2026-12-09T22:10:00+00:00",
-      "angles": [
-        "① 家計の固定費への直撃：値上げ・金利・制度変更は年間数万円単位の手残り差を生む",
-        "② 放置損を防ぐチェック：控除・補助・契約プランの見直し期限を早めに確認するのが鉄則",
-        "③ 企業・働き方への影響：物価と金利の動きは賃上げ・採用・副業単価にも波及する"
-      ]
-    },
-    {
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
@@ -775,10 +747,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "空港で障害 宅配便など遅れる恐れ",
-      "summary": "空港で障害 宅配便など遅れる恐れ",
-      "link": "https://news.yahoo.co.jp/pickup/6605637?source=rss",
-      "published_at_utc": "2026-12-09T11:41:12+00:00",
+      "title": "ホンダ社長に40代 約半世紀ぶり",
+      "summary": "ホンダ社長に40代 約半世紀ぶり",
+      "link": "https://news.yahoo.co.jp/pickup/6605673?source=rss",
+      "published_at_utc": "2026-12-10T00:56:25+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -789,10 +761,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "JALとANAのシステム障害が復旧",
-      "summary": "JALとANAのシステム障害が復旧",
-      "link": "https://news.yahoo.co.jp/pickup/6605630?source=rss",
-      "published_at_utc": "2026-12-09T10:24:21+00:00",
+      "title": "積水ハウス 9年ぶりに社長交代へ",
+      "summary": "積水ハウス 9年ぶりに社長交代へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605705?source=rss",
+      "published_at_utc": "2026-12-10T04:43:43+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -803,10 +775,10 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "三井住友信託銀 5年ルール廃止へ",
-      "summary": "三井住友信託銀 5年ルール廃止へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
-      "published_at_utc": "2026-12-09T04:57:50+00:00",
+      "title": "国家公務員にボーナス 平均78万円",
+      "summary": "国家公務員にボーナス 平均78万円",
+      "link": "https://news.yahoo.co.jp/pickup/6605697?source=rss",
+      "published_at_utc": "2026-12-10T03:41:23+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
@@ -817,10 +789,38 @@
       "source_name": "Yahoo!経済",
       "impact_domain": "社会・暮らし",
       "impact_score": 62,
-      "title": "いなば猫用フード かび毒を検出",
-      "summary": "いなば猫用フード かび毒を検出",
-      "link": "https://news.yahoo.co.jp/pickup/6605626?source=rss",
-      "published_at_utc": "2026-12-09T09:39:04+00:00",
+      "title": "世界EV販売台数 11月は今年最高",
+      "summary": "世界EV販売台数 11月は今年最高",
+      "link": "https://news.yahoo.co.jp/pickup/6605693?source=rss",
+      "published_at_utc": "2026-12-10T02:55:31+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "スギ薬局の課長が死亡 労災認定",
+      "summary": "スギ薬局の課長が死亡 労災認定",
+      "link": "https://news.yahoo.co.jp/pickup/6605690?source=rss",
+      "published_at_utc": "2026-12-10T02:54:48+00:00",
+      "angles": [
+        "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
+        "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
+        "③ 一次情報の見分け方：見出しだけで判断せず公式リリースと複数報道を突き合わせる"
+      ]
+    },
+    {
+      "source_name": "Yahoo!経済",
+      "impact_domain": "社会・暮らし",
+      "impact_score": 62,
+      "title": "K-POPハマる若者 背景に韓国政策",
+      "summary": "K-POPハマる若者 背景に韓国政策",
+      "link": "https://news.yahoo.co.jp/pickup/6605704?source=rss",
+      "published_at_utc": "2026-12-10T04:51:33+00:00",
       "angles": [
         "① 表面ニュースの先を読む：公式発表の背景にあるコスト構造と規制の動きを整理",
         "② 私たちの暮らしへの接点：利用中のサービス・料金・手続きに変化が出ないか確認",
