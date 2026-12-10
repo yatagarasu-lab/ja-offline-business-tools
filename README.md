@@ -7,6 +7,8 @@
 🌐 **今すぐブラウザで無料体験（登録不要・外部送信0バイト / Free Instant Browser Demos）:**
 - 🧰 **【NEW・全ツール一覧ハブ】ブラウザ即起動・無料オフラインツール全集（スマホ＆PC対応）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/tools
 - 🤖 **【NEW・世界初e-Gov法令v2＋補助金MCP＆2027年労務】Japan Gov & e-Gov Law MCP / JP-HR 2027 実務ワークベンチ（無料試算＆オフラインPro版）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/jp-api （[MCP GitHub](https://github.com/yatagarasu-lab/streamcraft-jp-gov-mcp)）
+- 📊 **【2027年10月法改正・36人以上】社会保険適用拡大 47都道府県料率・3シナリオ会社負担シミュレーター（無料試算＆オフラインPro版）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/shakai-hoken-2027-36
+- ⛑ **【2027年1月1日義務化】個人事業者・一人親方の業務上災害報告 義務判定＆13項目電子申請CSVツール**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/freelance-saigai-2027
 - 🛡 **【NEW・2026年10月法改正義務化】KasuharaShield 2026（自社名入りA4店頭掲示PNG/PDF・厚労省4措置進捗・電話/対面断り台本・客観証拠CSV）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/kasuhara-2026/
 - 🔬 **【NEW・2026年12月AI監査】ProofLens 2026（PNG caBX / JPEG APP11 / MP4 C2PA uuid 実バイナリ解析 ＆ mcp.json/CLAUDE.md 静的セキュリティ監査）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/prooflens/
 - 🚨 **【NEW・VTuber/配信者向け】放送事故エマージェンシーBOX 体験デモ（1キーで幕間＋ダミー画面＋6種放送事故SE＋復帰カウント）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/panic-box/
