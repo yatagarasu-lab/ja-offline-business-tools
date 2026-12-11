@@ -18,7 +18,7 @@
 - 🔍 **【NEW・物販/リセール】お宝目利きルーペ道場 体験デモ（スマホ対応・フリマ30商品10秒検品＆仕入れ上限逆算トレーニング）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/mekiki-loupe/
 - 🎬 **【VTuber/配信者向け】StreamCraft OBS統合配信ボード 無料ライブプレビュー（歌枠セトリ・ルーレット・トーク・タイマー・CSS編集ゼロ）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/obs-demo/
 - 🎯 **【VTuber/配信者向け】StreamCraft OBS配信ウィジェット4点 無料ライブプレビュー（目標ゲージ・耐久カウンター・速報テロップ・BGM表示）**: https://yatagarasu-lab.github.io/ja-offline-business-tools/obs-widgets-demo/
-- 🔐 **LocalVault AI会話ローカル保存・検索ビューア 無料体験デモ**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/localvault/
+- 🔐 **LocalVault AI会話ローカル保存・検索ビューア 無料体験デモ**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/localvault/) / [Chrome Web Store 1-Click Free Install](https://chromewebstore.google.com/detail/lcncebpknchljefaogbklgihpeojnpbg
 - 📦 **ResaleSpread Pro 30（フリマ・EC 30商品手残り一括逆算）無料体験デモ**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/resale-pro/
 - 📡 **法改正・補助金・セキュリティ速報レーダー（毎日自動更新）**: https://fortune-linebot-rrwjs5trvq-an.a.run.app/radar/
 - 🚀 **クリーン公式オフラインWebツール集 (JP / EN・CSP外部通信遮断)**: https://yatagarasu-lab.github.io/ja-offline-business-tools/
