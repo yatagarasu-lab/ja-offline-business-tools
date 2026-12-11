@@ -1,5 +1,7 @@
 # ja-offline-business-tools 🇯🇵
 
+
+> 🎍 **2026→2027 年越しOBS配信ツール新発売**：[初夢カウントダウン卓 2027 無料ライブ体験](https://fortune-linebot-rrwjs5trvq-an.a.run.app/hatsuyume-2027/)（0秒自動打ち上げ花火×神社おみくじ筒×お題スロット・[BOOTH無料体験版¥0](https://yatagarasueye.booth.pm/items/9360359)／[PRO¥500](https://yatagarasueye.booth.pm/items/9360357)）
 **Zero-dependency, 100% offline Python utilities for Japanese e-commerce profit/GMROI calculation, 2026 Invoice System (80% → 70% deduction) verification, and zero-trust PII redaction before sending text to AI chats.**
 
 月額固定費0円・外部通信0バイト・Python標準ライブラリのみで動作する、個人事業主・EC物販セラー・開発者向けの実務CLIツール集です。
